@@ -14,6 +14,7 @@ import './mech8.js';
 import './mech9.js';
 import './mech10.js';
 import './mech11.js';
+import './mech12.js';
 import { KEY, keyBox, markHtml, TRACE } from './keys.js';
 import { TOYS } from '../ui/toy.js';
 import { withReads } from './read.js';
