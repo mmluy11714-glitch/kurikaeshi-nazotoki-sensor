@@ -1,7 +1,7 @@
 // 既存の謎に、端末の機能を足した別版（2026-12-24）。元の謎と同じ話には出ない（kin）。名前の末尾は 12
 import { head, MECH } from './mech.js';
 import { BANK } from './words.js';
-import { def as def7, ON, addAny, wrap, fill, say, seq, len, later, MORE, DRIVE, GRP, NEED, LAB, emit } from './mech7.js';
+import { def as def7, ON, addAny, wrap, fill, say, seq, len, later, COL, MORE, DRIVE, GRP, NEED, LAB, emit } from './mech7.js';
 import { TOYS } from '../ui/toy.js';
 
 // 既存の謎に、端末の機能を足した別版（2026-12-24）。書き方は mech8.js と同じ。どれも kin に元の謎の id を書く（同じ話には、元の謎と両方は出ない）
@@ -235,6 +235,167 @@ doll12|おどろくおうむ|見張りのおうむ|見張りのおうむ。戸�
 turn12|おもりの輪|おもりの輪|おもりをつけて回す、字の輪。紙の1枚が、旗の前で止まった1字。|旗の下に、字の輪がある。ふちに、黒いおもりが2つ。軽くふれただけで、よく回る。|4
 scale12|鳥の来る天びん|鳥の来る天びん|天びんと、鳥1羽ぶんずつ重くなる棚。丸の段に来る石が、名になるという。|天びんが並んでいる。近づくと、小さな鳥が、いっせいに飛び立った。|5
 liar12|うそ発見器|うそ発見器|うそ発見器と、3人の話。札の中に、言葉の字がある。|うそ発見器が置いてある。歩くだけで、針の線が乱れてしまう。|5`);
+}
+
+// 元からある謎の「別版」（2026-12-24）。どれも kin に元の謎の id を書く（同じ話に、元の謎といっしょには出ない）
+{ // ==== 担当B ====
+  // ヒントに答えが出る盤・読みまちがいが答えと同じになる盤は、作らない
+  const shown = v => v.replace(/<p class="cs-say">.*?<\/p>/g, '').replace(/<[^>]*>/g, '').replace(/[^ぁ-ん]/g, '');
+  const def = (id, sense, o) => def7(id, sense, { ...o, gen: (a, R, ctx, lv, th) => { const d = o.gen(a, R, ctx, lv, th); return !d || o.hints(d, a).slice(0, 2).some(t => t.includes(a)) || (o.near && o.near(d)[0] === a) || shown(o.view(d, { esc: String }, {})).includes(a) ? null : d; } });
+  const uniq = a => [...new Set(a)], noDbl = (p, q) => (w, c) => len(p, q)(w, c) && [...w].every((x, i, a) => !i || x !== a[i - 1]);
+  const not = (ok, ws) => (w, c) => ok(w, c) && !ws.some(x => x.includes(w)); // 説明の文に出る言葉は、答えに使わない
+  const night = f => (b, v) => { const was = b.classList.contains('on'), on = v == null ? !was : !!v; if (on === was) return; b.classList.toggle('on', on); if (f) f(b, on); };
+  const svg = (w, h, body, label, cls = '') => `<svg class="cs-svg ${cls}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${label}">${body}</svg>`;
+  const f1 = v => +v.toFixed(1);
+
+  // ---- ghosts の別版：光るインクは、昼に浴びた光のぶんだけ光る。カーテンの影の下にあった所は、夜になっても光らない ----
+  const half = i => (i % 4 > 1 ? 1 : 0);
+  def('ghosts12', 'dark', { kin: 'ghosts', ok: not(len(3, 5), ['カーテン', 'ひかり', 'インク', 'かげ', 'ひるま']),
+    gen(a, R, { K }) { const c = [...a], L = c.length; for (let t = 0; t < 60; t++) {
+      const at = R.shuffle(seq(12)).slice(0, L), s = R.int(0, 1), vis = seq(L).filter(k => half(at[k]) !== s), mis = seq(L).filter(k => half(at[k]) === s);
+      if (!mis.length || !vis.length || Math.min(...mis) > Math.max(...vis) || at.every((x, i) => !i || x > at[i - 1])) continue; // はじめの夜は、数がとびとびになる
+      const dc = fill(R, K, c, 12 - L); let k = 0; return { s, g: seq(12).map(i => (at.includes(i) ? { c: c[at.indexOf(i)], n: at.indexOf(i) + 1 } : { c: dc[k++], n: 0 })) }; } return null; },
+    solve: d => [d.g.filter(x => x.n).sort((x, y) => x.n - y.n).map(x => x.c).join('')],
+    hints(d, a) { const v = d.g.filter((x, i) => x.n && half(i) !== d.s).map(x => x.n).sort(), m = d.g.filter((x, i) => x.n && half(i) === d.s).map(x => x.n).sort(); return ['光るインクは、自分では光を作れない。昼のあいだに浴びた光を、夜になってはき出している。', `カメラを手で覆うと、夜になる。はじめのままだと、光るのは、点が${v.join('つと')}つの所だけ。${m.join('つと')}つの所は、カーテンの影で、光を浴びていない。明るいうちにカーテンを反対側へ引いてから、もう一度夜にする。点の少ない順に、その場所の字を読む。`, head(a)]; },
+    view: (d, h, th) => say(th, '光るインクで書いた紙と、窓のカーテン。') + wrap('ghosts12', `<div class="gh_b12" data-s="${d.s}"><div class="wn_b12"><button type="button" data-toy="cs_curt_b12">↔ カーテン</button></div><div class="pp_b12">${d.g.map(x => `<span><b>${h.esc(x.c)}</b><i>${'<u></u>'.repeat(x.n)}</i></span>`).join('')}</div></div>`) });
+  TOYS.cs_curt_b12 = el => { const g = el.closest('.gh_b12'); g.dataset.s = 1 - g.dataset.s; };
+  ON.ghosts12 = night((b, on) => { const g = b.querySelector('.gh_b12'); if (on) g.querySelectorAll('.pp_b12 span').forEach((e, i) => e.classList.toggle('gw_b12', half(i) !== +g.dataset.s)); });
+
+  // ---- mix の別版：びんを振ると、絵の具はまざって1つの色になる。油は、また2つに分かれる ----
+  const DYE = { r: '#d2402f', b: '#2f62b5', y: '#f2c52e', w: '#ffffff', k: '#2b2b2b' }, DN = { r: '赤', b: '青', y: '黄', w: '白', k: '黒' };
+  const MIXED = [['緑', '#3f9a4d', 'by'], ['だいだい', '#ee8a2a', 'ry'], ['紫', '#7c4a9e', 'br'], ['桃色', '#f3a3b0', 'rw'], ['水色', '#9cc9ec', 'bw'], ['灰色', '#9a9a9a', 'kw']];
+  const BT = 'M17 4H31V16Q42 21 42 33V66Q42 72 36 72H12Q6 72 6 66V33Q6 21 17 16z';
+  def('mix12', 'shake', { kin: 'mix', ok: not((w, c) => len(3, 6)(w, c) && uniq([...w]).length <= 5, ['だいだい', 'みずいろ', 'あぶら', 'えのぐ', 'はいいろ']),
+    gen(a, R, { K }) { const c = [...a], u = uniq(c), M = R.shuffle(seq(6)), dc = fill(R, K, c, 8), it = u.map((x, i) => ({ c: x, m: M[i], o: 0 }));
+      R.shuffle(u.map((_, i) => i)).slice(0, Math.min(u.length, 3)).forEach(i => it.push({ c: dc.pop(), m: M[i], o: 1 })); // 同じ2色の、油のびん
+      let k = u.length; while (it.length < 8) { it.push({ c: dc.pop(), m: M[k % 6], o: k > 5 || R.int(0, 1) }); k++; }
+      return { it: R.shuffle(it).map(x => ({ ...x, f: R.int(0, 1) })), p: c.map(x => M[u.indexOf(x)]) }; },
+    solve: d => { const o = d.p.map(m => d.it.filter(x => x.m === m && !x.o)); return o.every(x => x.length === 1) ? [o.map(x => x[0].c).join('')] : []; },
+    hints(d, a) { const m = MIXED[d.p[0]], n = d.it.filter(x => x.m === d.p[0]).length; return ['紙のしみの色は、どのびんの中にも見あたらない。びんは長いあいだ、だれもさわっていない。', `紙の左はしは、${m[0]}。${DN[m[2][0]]}と${DN[m[2][1]]}に分かれたびんなら、端末を振ると${m[0]}になりそうだ。${n > 1 ? `そのびんは${n}本ある。ところが、片方は油で、振ってもまた分かれてしまう。` : ''}振ったあとの色が紙と同じびんを探し、紙の左から順に、びんの字を読む。`, head(a)]; },
+    view: (d, h, th) => say(th, '2色に分かれたびんと、しみのついた紙。') + `<p class="bl_b12">${d.p.map(m => `<svg viewBox="0 0 40 40" width="42" height="42" aria-hidden="true"><path d="M20 3C28 2 30 9 35 13C41 19 35 25 35 30C33 38 25 34 19 37C12 39 9 33 6 28C0 22 5 17 7 11C10 5 14 4 20 3z" fill="${MIXED[m][1]}" stroke="#0003"/></svg>`).join('<i>▶</i>')}</p>` + wrap('mix12', `<div class="bo_b12">${d.it.map((x, i) => { const [p, q] = x.f ? [...MIXED[x.m][2]].reverse() : [...MIXED[x.m][2]], y = 44; return `<span class="${x.o ? 'oi_b12' : 'pa_b12'}"><svg viewBox="0 0 48 76" width="54" height="84" aria-hidden="true"><clipPath id="bt${i}_b12"><path d="${BT}"/></clipPath><path d="${BT}" fill="#eef4f4"/><g clip-path="url(#bt${i}_b12)"><g class="ly_b12"><path d="M0 24H48V${y}H0z" fill="${DYE[p]}"/><path d="M0 ${y}H48V76H0z" fill="${DYE[q]}"/></g><path class="mx_b12" d="M0 24H48V76H0z" fill="${MIXED[x.m][1]}"/><g class="dr_b12">${[[13, 33, 4], [24, 38, 5], [35, 31, 4], [14, 54, 5], [27, 50, 4], [36, 60, 5], [20, 65, 4]].map(([X, Y, r], j) => `<circle cx="${X}" cy="${Y}" r="${r}" fill="${DYE[j < 3 ? q : p]}"/>`).join('')}</g></g><path d="${BT}" fill="none" stroke="#50606a" stroke-width="2.5"/><path d="M15 1H33V9H15z" fill="#a8743f" stroke="#5e4214"/></svg><b>${h.esc(x.c)}</b></span>`; }).join('')}</div>`) });
+  ON.mix12 = b => { b.classList.remove('on', 'dn_b12'); void b.offsetWidth; b.classList.add('on'); later(b, '_t', () => b.classList.add('dn_b12'), 1100); };
+
+  // ---- depth の別版：提灯の大きさは、ばらばら。夜、地面に落ちた灯りの輪で、ほんとうの遠さが分かる ----
+  const DX = (i, n) => 8 + (i + 0.5) * 284 / n, DY = (k, L) => 218 - k * (92 / Math.max(1, L - 1));
+  def('depth12', 'dark', { kin: 'depth', ok: not(len(3, 6), ['ひろば', 'ちょうちん', 'てまえ', 'まつり']),
+    gen(a, R, { K }) { const c = [...a], L = c.length, n = Math.min(7, L + 2); for (let t = 0; t < 80; t++) {
+      const x = R.shuffle(seq(n)), z = R.shuffle(seq(n)), dc = fill(R, K, c, n - L), it = seq(n).map(i => ({ c: i < L ? c[i] : dc[i - L], k: i < L ? i : -1, x: x[i], z: z[i], y: R.int(0, 2) })).sort((p, q) => p.x - q.x), li = it.filter(p => p.k >= 0);
+      const by = f => li.slice().sort(f).map(p => p.c).join(''); if ([by((p, q) => q.z - p.z), by((p, q) => p.z - q.z), by((p, q) => p.x - q.x), by((p, q) => q.x - p.x)].includes(a) || it.find(p => p.z === n - 1).k === 0) continue; // 大きさや、並びのままでは読めない
+      return { it, L }; } return null; },
+    solve: d => [d.it.filter(p => p.k >= 0).sort((p, q) => p.k - q.k).map(p => p.c).join('')],
+    near: d => [d.it.filter(p => p.k >= 0).sort((p, q) => q.z - p.z).map(p => p.c).join(''), 'それは、大きい順。提灯は、もとから大きさがちがう。'],
+    hints(d, a) { const b = d.it.slice().sort((p, q) => q.z - p.z)[0], o = d.it.find(p => p.k === 0); return ['提灯は、もともと大きさがばらばら。大きいから近い、とは言えない。では、提灯の真下の地面は。', `カメラを手で覆うと、夜になる。灯りのついた提灯は、真下の地面に、光の輪を落とす。いちばん大きい「${b.c}」が、いちばん近いわけではない。いちばん手前の地面を照らすのは「${o.c}」。輪のある所が手前の物から、奥へ順に読む。輪のない提灯は、消えている。`, head(a)]; },
+    view(d, h, th) { const n = d.it.length, HZ = 112; return say(th, '夜祭りの広場につるした、大小の提灯。見物の人は、手前から奥へ歩いていく。') + wrap('depth12', svg(300, 232, `<rect class="sk_b12" width="300" height="232" rx="6"/><path class="gr_b12" d="M0 ${HZ}H300V226Q300 232 294 232H6Q0 232 0 226z"/><path class="gl_b12" d="${seq(11).map(i => `M${150 + (i - 5) * 14} ${HZ}L${150 + (i - 5) * 74} 232`).join('')}${[118, 128, 143, 165, 196].map(y => `M0 ${y}H300`).join('')}"/>${d.it.map((p, i) => { const x = f1(DX(i, n)), r = 12.5 + p.z * (n > 6 ? 1.1 : 1.4), y = 34 + p.y * 17 + (r - 12) * 0.6; const q = p.k < 0 ? '' : (y2 => { const s = (y2 - HZ) / 106; return `<ellipse class="po_b12" cx="${x}" cy="${f1(y2)}" rx="${f1(8 + s * 14)}" ry="${f1(2.6 + s * 4.6)}"/>`; })(DY(p.k, d.L)); return `${q}<g class="${p.k < 0 ? 'of_b12' : 'lt_b12'}"><path d="M${x} 0V${f1(y - r)}" stroke="#6d5a45" stroke-width="1.5"/><ellipse cx="${x}" cy="${f1(y)}" rx="${f1(r)}" ry="${f1(r * 1.1)}"/><path d="M${f1(x - r * 0.5)} ${f1(y - r * 1.02)}h${f1(r)}M${f1(x - r * 0.5)} ${f1(y + r * 1.02)}h${f1(r)}" stroke="#3a2a1c" stroke-width="3.5"/><text x="${x}" y="${f1(y + 6)}" text-anchor="middle">${h.esc(p.c)}</text></g>`; }).join('')}`, '提灯をつるした広場')); } });
+  ON.depth12 = night();
+
+  // ---- price の別版：はかりをゆすると、荷物が1つずつ落ちる。目盛りの減ったぶんが、落ちた荷物の重さ ----
+  const reads = d => { let s = d.w.reduce((x, y) => x + y, 0); return d.w.map(v => { const r = s; s -= v; return r; }); }, tagOf = (d, v) => (d.tags.find(t => t[0] === v) || [0, ''])[1];
+  def('price12', 'shake', { kin: 'price', ok: not(len(3, 5), ['にもつ', 'はかり', 'おもさ', 'めもり', 'ひとつ']),
+    gen(a, R, { K }) { const c = [...a], u = uniq(c); for (let t = 0; t < 80; t++) { const v = R.shuffle([2, 3, 4, 5, 6, 7, 8, 9]).slice(0, u.length), w = c.map(x => v[u.indexOf(x)]), rs = reads({ w }), ex = rs.slice(0, -1); if (ex.some(r => v.includes(r))) continue; const dc = fill(R, K, c, ex.length + 1), nx = R.pick([2, 3, 4, 5, 6, 7, 8, 9].filter(x => !v.includes(x)));
+      return { w, tags: u.map((x, i) => [v[i], x]).concat(ex.map((r, i) => [r, dc[i]]), [[nx, dc[ex.length]]]).sort((x, y) => x[0] - y[0]) }; } return null; },
+    solve: d => [d.w.map(v => tagOf(d, v)).join('')], near: d => [reads(d).map(v => tagOf(d, v)).join(''), 'それは、のこった荷物ぜんぶの重さ。'],
+    hints(d, a) { const r = reads(d); return ['はかりの数は、のっている荷物ぜんぶの重さ。1つずつの重さは、どこにも出ていない。けれど、荷物はしっかり積んでなさそうだ。', `端末を振ると、はかりがゆれて、荷物が上から1つずつ落ちて、数が減る。はじめは${r[0]}、1つ落ちると${r[1]}。${r[0]}や${r[1]}の札ではなく、減ったぶんの数の札を見る。落ちた順に、札の字を読む。`, head(a)]; },
+    view(d, h, th) { const L = d.w.length, by = 122, H = 21; return say(th, 'はかりに積んだ荷物と、中身の札。') + wrap('price12', svg(290, 178, `<path d="M0 170H290" stroke="#8a6d43" stroke-width="4"/><path d="M92 ${by}H198L190 ${by + 9}H100z" fill="#8f9aa3" stroke="#4a555e" stroke-width="2"/><path d="M104 ${by + 9}H186L196 168H94z" fill="#c4513a" stroke="#6f2417" stroke-width="2"/><rect x="116" y="${by + 14}" width="58" height="28" rx="3" fill="#fffdf4" stroke="#4a555e" stroke-width="2"/><text class="nm_b12" x="145" y="${by + 35}" text-anchor="middle">${reads(d)[0]}</text>${d.w.map((_, i) => { const k = L - 1 - i, x = 117 + [0, 5, -4, 3, -5][k % 5], y = by - H * (k + 1), tx = (i % 2 ? 224 : 10) - x, ty = 168 - H * (Math.floor(i / 2) + 1) - y; return `<g class="bx_b12" style="--x:${tx}px;--y:${ty}px"><rect x="${x}" y="${y}" width="56" height="${H - 1}" rx="2" fill="${['#d9b27c', '#cfa56c'][k % 2]}" stroke="#6b4a26" stroke-width="1.6"/><path d="M${x + 28} ${y}v${H - 1}M${x} ${y + 10}h56" stroke="#8a5f33" stroke-width="2"/></g>`; }).join('')}`, 'はかりと荷物') + `<p class="tp_b12" data-r="${reads(d).concat(0).join()}" data-i="0"><i>記録</i><span>${reads(d)[0]}</span></p><div class="tg_b12">${d.tags.map(([v, c]) => `<span><small>${v}</small><b>${h.esc(c)}</b></span>`).join('')}</div>`); } });
+  ON.price12 = b => { const t = Date.now(); if (t - (b._t0 || 0) < 350) return; b._t0 = t; const p = b.querySelector('.tp_b12'), r = p.dataset.r.split(','), i = (+p.dataset.i + 1) % r.length; p.dataset.i = i; b.querySelectorAll('.bx_b12').forEach((e, k) => e.classList.toggle('fl_b12', k < i)); b.querySelector('.nm_b12').textContent = r[i]; p.querySelector('span').textContent = r.slice(0, i + 1).join(' ▶ '); };
+
+  // ---- receipt の別版：赤い下じき・青い下じき。同じ色のインクの字は、消えて見える。残った字で数える ----
+  const GOODS = 'りんごあめ わたあめ たこやき やきそば らむね かきごおり いかやき べっこうあめ とうもろこし からあげ かざぐるま みずふうせん こおりみず あまざけ いちごあめ ぶどうあめ もちだんご やきとり ひやしあめ ほしいも くろみつもち きなこもち ぬいぐるみ ねこのおめん さるのおめん うちわ はなび てぬぐい まめだいふく けむりだま むぎちゃ つりざお えびせん なつみかん あさりごはん のしいか そらまめ ほたるかご みかんあめ ゆでたまご ぬりえ しろくま ふうりん うめぼし のりまき おにぎり つけもの えんぴつ けしごむ てぶくろ ゆのみ へちますい せんべい よもぎもち ゆずしお わりばし つまようじ さつまいも はちみつ くつひも めざまし ものさし かみひこうき やまのゆ とりのふえ おりがみ こむぎこ にんじん れんこん ほうれんそう みそしる つめきり はぶらし いろえんぴつ ろうそく あぶらあげ わさび たわし ふろしき ゆびわ きつねうどん なべしき'.split(' ').filter(w => !/[ーゃゅょっぁぃぅぇぉ]/.test(w) && [...w].length >= 3 && [...w].length <= 6);
+  const cut = (x, k) => [...x.g].filter((_, i) => x.k[i] !== k), rd = (x, k) => cut(x, k)[x.n - 1] || ''; // k の色のインクが消えたとき、n つ目の字
+  const INK = ['', '赤', '青'];
+  def('receipt12', 'color', { kin: 'receipt', ok: not((w, c) => len(3, 5)(w, c) && [...w].every(x => GOODS.some(g => [...g].indexOf(x) > 0)), ['なまえ', 'みほん', 'したじき']),
+    gen(a, R, { K }) { for (let t = 0; t < 40; t++) {
+      const T = R.int(1, 2), O = 3 - T, used = new Set([a]);
+      const mk = w => { const out = []; for (const ch of w) { const o = R.shuffle(GOODS.filter(g => !used.has(g) && !g.includes(a) && [...g].indexOf(ch) > 0)); let hit = null; for (const g of o.slice(0, 12)) { const L = [...g], p = L.indexOf(ch); for (let q = 0; q < 12 && !hit; q++) { const k = L.map((_, i) => (i === p ? R.pick([0, 0, O]) : R.pick([0, T, T, O]))), x = { g, k }; if (k.slice(0, p).every(v => v !== T)) continue; x.n = p + 1 - k.slice(0, p).filter(v => v === T).length; if (rd(x, T) === ch && rd(x, 0.5) !== ch && rd(x, O) !== ch && cut(x, T).length > 1 && k.includes(O) && k.includes(0)) hit = x; } if (hit) break; } if (!hit) return null; used.add(hit.g); out.push(hit); } return out; };
+      const it = mk([...a]); if (!it || uniq(it.map(x => x.n)).length < 2) continue;
+      const nm = R.shuffle(BANK.filter(w => [...w].length === 3 && w !== a && K.ok(w) && uniq([...w]).length === 3))[0], ex = mk([...nm]); if (!ex || uniq(ex.map(x => x.n)).length < 2) continue;
+      if (ex.filter(x => cut(x, T).length !== x.n).length < 2) continue; // 見本は「残った字の最後」でも合わないように
+      return { it, ex, nm }; } return null; },
+    solve: d => uniq([1, 2].filter(k => d.ex.map(x => rd(x, k)).join('') === d.nm).map(k => d.it.map(x => rd(x, k)).join(''))),
+    hints(d, a) { const k = [1, 2].find(q => d.ex.map(x => rd(x, q)).join('') === d.nm), x = d.ex[0]; return ['見本のレシートは、名前が破れていない。品物の字と、個数と、名前の3字。そのまま見ても、つじつまが合わない。', `色の下じきを重ねると、同じ色のインクの字だけ、見えなくなる。${INK[k]}い物をカメラに映すと、見本の1行目は「${cut(x, k).join('')}」。その${x.n}つ目が、名前の「${rd(x, k)}」。個数は、残った字の何番目かを表している。破れたほうも同じに、上の行から順に読む。`, head(a)]; },
+    view(d, h, th) { const rc = (l, nm, t) => `<div><small>${t}</small>${l.map(x => `<p><span>${[...x.g].map((c, i) => `<b class="${['', 'r_b12', 'b_b12'][x.k[i]]}">${h.esc(c)}</b>`).join('')}</span><u>${x.n}つ</u></p>`).join('')}<p class="no_b12"><i>名前</i><u>${nm}</u></p></div>`;
+      return say(th, '3色のインクで打ったレシートが2枚。片方は、名前が破れている。') + wrap('receipt12', `<div class="rc_b12">${rc(d.ex, h.esc(d.nm), '見本')}${rc(d.it, '？'.repeat(d.it.length), '破れたほう')}</div><video class="cam" muted playsinline hidden></video>`, `<span class="pal">${Object.entries(COL).map(([n, c]) => `<button type="button" data-toy="cs_col" data-c="${n}" style="background:${c}" aria-label="${n}"></button>`).join('')}</span>`); } });
+  ON.receipt12 = (b, v) => { if (COL[v]) b.querySelector('.rc_b12').dataset.k = v; };
+
+  // ---- sora の別版：昼は建物のあいだの空、夜は窓の灯り。明るい所は、昼と夜で入れかわる ----
+  const DOT = { あ: '1f 01 05 06 04 04 08', い: '01 02 04 0c 14 04 04', う: '04 1f 11 11 01 02 04', え: '00 1f 04 04 04 04 1f', お: '02 1f 02 06 0a 12 02', か: '08 1f 09 09 09 09 12', き: '04 1f 04 1f 04 04 04', く: '0f 09 11 01 01 02 0c', け: '08 0f 12 02 02 02 04', こ: '00 1f 01 01 01 01 1f', さ: '0a 1f 0a 0a 02 04 08', す: '00 1f 01 02 04 0a 11', せ: '08 1f 09 0a 08 08 07', た: '0f 09 15 03 01 02 0c', ち: '02 1c 04 1f 04 04 08', て: '0e 00 1f 04 04 04 08', と: '08 08 08 0c 0a 08 08', な: '04 04 1f 04 04 08 10', に: '00 0e 00 00 00 00 1f', ぬ: '00 1f 01 0a 04 0a 10', ね: '04 1f 02 04 0e 15 04', の: '01 01 01 01 02 04 18', は: '00 0a 0a 0a 0a 11 11', ひ: '10 10 1f 10 10 10 0f', ふ: '00 1f 01 01 01 02 0c', へ: '00 00 08 14 02 01 00', ほ: '04 1f 04 04 15 15 04', ま: '00 1f 01 01 0a 04 02', む: '04 04 08 08 11 1f 01', め: '01 01 0a 06 04 0a 10', も: '00 1f 08 1f 08 08 07', ゆ: '00 0e 02 02 02 02 1f', よ: '1f 01 01 1f 01 01 1f', ら: '0e 00 1f 01 01 02 0c', り: '11 11 11 11 01 02 04', る: '04 14 14 14 15 15 16', れ: '10 10 10 11 12 14 18', ろ: '00 1f 11 11 11 11 1f', わ: '00 1f 11 11 01 02 0c' };
+  const bitsOf = c => DOT[c].split(' ').map(x => parseInt(x, 16).toString(2).padStart(5, '0')).join(''), DK = Object.keys(DOT);
+  def('sora12', 'dark', { kin: 'sora', ok: not((w, c) => len(3, 5)(w, c) && MECH.sora.ok(w, c) && [...w].slice(2).every(x => DOT[x]), ['かげえ', 'たてもの', 'そら', 'まど', 'カタカナ']),
+    gen(a, R, ctx) { const c = [...a], s = MECH.sora.gen(c.slice(0, 2).join(''), R, ctx, 3), n = c.length - 2, at = R.shuffle([0, 1, 2]).slice(0, n).sort(); return { g: s.g, b: seq(3).map(i => (at.includes(i) ? bitsOf(c[2 + at.indexOf(i)]) : '')), r: seq(3).map(() => [R.int(6, 18), R.int(0, 2)]) }; },
+    solve: d => [MECH.sora.solve({ g: d.g })[0] + d.b.filter(Boolean).map(x => DK.find(k => bitsOf(k) === x)).join('')],
+    near: d => { const u = MECH.sora.solve({ g: d.g })[0], v = d.b.filter(Boolean).map(x => DK.find(k => bitsOf(k) === x)).join(''); return [v + u, '題は「朝から夜まで」。始まりは、朝のほう。']; },
+    hints(d, a) { const n = d.b.filter(Boolean).length; return ['建物は、昼も夜も、黒いかたまり。昼と夜で、明るいのはどこだろう。', `昼に明るいのは、建物と建物のあいだの空。その形が、カタカナ2字になっている。カメラを手で覆うと夜になり、こんどは窓の灯りが、カタカナ${n}字になる。題のとおり、昼の2字から夜の${n}字へ、どちらも左から読む。`, head(a)]; },
+    view(d, h, th) { const BW = 58, GW = 44, T = 30, CH = 78, X = k => 4 + k * (BW + GW), W = 4 * 2 + BW * 3 + GW * 2, H = T + CH + 12;
+      const gap = d.g.map((g, k) => { const v = MECH.sora.view({ g: [g], win: [], flip: 0, top: [[3, 0], [3, 0]], lv: 3 }, h, {}), p = (v.match(/<svg x=[^>]*>(.*?)<\/svg>/) || [0, ''])[1]; return `<svg x="${X(k) + BW}" y="${T}" width="${GW}" height="${CH}" viewBox="0 0 44 78" overflow="hidden">${p}</svg>`; }).join('');
+      const bl = seq(3).map(k => { const [r, z] = d.r[k], x = X(k); return `<path d="M${x} ${T + 1}V${T - r}${z === 1 ? `L${x + BW / 2} ${T - r - 8}L${x + BW} ${T - r}` : z === 2 ? `H${x + 20}V${T - r - 7}H${x + 38}V${T - r}H${x + BW}` : `H${x + BW}`}V${T + 1}z"/>`; }).join('');
+      const wins = seq(3).map(k => seq(35).map(i => `<rect class="${d.b[k][i] === '1' ? 'w_b12' : ''}" x="${X(k) + 6 + (i % 5) * 9.6}" y="${T + 4 + Math.floor(i / 5) * 10}" width="7.600" height="8"/>`).join('')).join('');
+      return say(th, '町の影絵。題は「朝から夜まで」。') + wrap('sora12', svg(W, H, `<rect class="sk_b12" width="${W}" height="${H}"/><g class="bd_b12">${bl}<rect x="4" y="${T}" width="${W - 8}" height="${CH}"/></g><g class="gp_b12">${gap}</g><g class="wi_b12">${wins}</g><rect y="${H - 12}" width="${W}" height="12" fill="#5b4a3a"/>`, '町の影絵')); } });
+  ON.sora12 = night();
+
+  // ---- spots の別版：写っているのは、別の場所ではなく、別の時刻。夜の灯りのつき方で、場所を見分ける ----
+  // 4種の絵：昼の色の絵、夜にともる所（6つ）
+  const PL = {
+    house: ['<path d="M8 66V32L36 8L64 32V66z" fill="#e8cfa6"/><path d="M3 34L36 5L69 34L64 38L36 14L8 38z" fill="#b4533b"/>', [[22, 36], [36, 36], [50, 36], [22, 54], [36, 54], [50, 54]]],
+    ship: ['<path d="M4 44H68L60 66H12z" fill="#3f6d92"/><path d="M12 44V25H56V44z" fill="#f4f0e4"/><path d="M36 26V6H45V26z" fill="#c4513a"/>', [[20, 35], [34, 35], [48, 35], [18, 55], [36, 55], [54, 55]]],
+    tree: ['<path d="M32 66V50H40V66z" fill="#7a5330"/><path d="M36 4L52 26H46L60 44H50L66 58H6L22 44H12L26 26H20z" fill="#4d8a4b"/>', [[36, 17], [27, 34], [45, 34], [18, 51], [36, 49], [54, 51]]],
+    tower: ['<path d="M22 66L27 18H45L50 66z" fill="#f2efe4"/><path d="M24 48L25.500 34H46.500L48 48z" fill="#c4513a"/><path d="M24 18H48L36 4z" fill="#5a6a78"/>', [[36, 24], [30, 38], [42, 38], [29, 57], [43, 57], [36, 12]]]
+  }, PKN = Object.keys(PL), SW = 74, SH = 102;
+  const place = (p, x, y) => `<g transform="translate(${x} ${y})">${PL[p.k][0].replace(/\.500/g, '.5')}${PL[p.k][1].map(([X, Y], i) => `<circle class="${p.l[i] ? 'ln_b12' : 'l0_b12'}" cx="${X}" cy="${Y}" r="5"/>`).join('')}</g>`;
+  def('spots12', 'dark', { kin: 'spots', ok: not(len(3, 5), ['みなと', 'しゃしん', 'まっくら', 'ばしょ']),
+    gen(a, R, { K }) { const c = [...a], u = uniq(c), dc = fill(R, K, c, 8 - u.length); for (let t = 0; t < 60; t++) {
+      const ls = []; for (const k of PKN) { let p, q, n = 0; do { p = seq(6).map(() => R.int(0, 1)); q = seq(6).map(() => R.int(0, 1)); n++; } while (n < 200 && (p.some((v, i) => v !== q[i]) ? p.filter((v, i) => v !== q[i]).length < 3 : true) || [p, q].some(z => { const s = z.reduce((x, y) => x + y, 0); return s < 2 || s > 4; })); ls.push({ k, l: p }, { k, l: q }); }
+      const g = R.shuffle(ls), at = R.shuffle(seq(8)).slice(0, u.length), pick = c.map(x => at[u.indexOf(x)]); if (pick.every((x, i) => !i || x > pick[i - 1])) continue;
+      let j = 0; return { g: g.map((p, i) => ({ ...p, c: at.includes(i) ? u[at.indexOf(i)] : dc[j++] })), f: pick.map(i => ({ k: g[i].k, l: g[i].l })) }; } return null; },
+    solve: d => { const o = d.f.map(f => d.g.filter(p => p.k === f.k && p.l.join() === f.l.join())); return o.every(x => x.length === 1) ? [o.map(x => x[0].c).join('')] : []; },
+    hints(d, a) { const n = d.f[0].l.reduce((x, y) => x + y, 0), nm = { house: '家', ship: '船', tree: '木', tower: '灯台' }[d.f[0].k]; return ['切れはしに写っているのは、この町のどこか。けれど、今ではない。', `カメラを手で覆うと、絵の町も夜になる。左はしの切れはしは、灯りが${n}つともった${nm}。${nm}は2つあるので、灯りのついた所をくらべて、同じほうを選ぶ。切れはしの左から順に、その札の字を読む。`, head(a)]; },
+    view: (d, h, th) => say(th, '港町の絵と、写真の切れはし。') + `<p class="ph_b12">${d.f.map(f => `<svg viewBox="0 0 72 72" width="56" height="56" role="img" aria-label="写真の切れはし"><rect width="72" height="72" fill="#10152a"/>${place(f, 0, 0)}</svg>`).join('')}</p>` + wrap('spots12', svg(300, 212, `<rect class="sk_b12" width="300" height="212" rx="5"/>${[0, 1].map(r => `<rect class="gd_b12" y="${70 + r * 104}" width="300" height="38"/>`).join('')}${d.g.map((p, i) => { const x = 2 + (i % 4) * SW, y = 4 + Math.floor(i / 4) * (SH + 2); return `<g class="pl_b12">${place(p, x + 1, y)}</g><rect x="${x + 24}" y="${y + 70}" width="26" height="26" rx="2" fill="#fbf3dc" stroke="#6b5a3c"/><text x="${x + 37}" y="${y + 90}" text-anchor="middle" font-size="19" font-weight="700" fill="#33220e">${h.esc(p.c)}</text>`; }).join('')}`, '港町の絵')) });
+  ON.spots12 = night();
+
+  // ---- skyline の別版：夜は、灯りしか見えない。けれど、灯りの無い高い塔も、後ろの灯りを隠している ----
+  const lineAt = ([s, k]) => { const r = seq(5).map(i => (s < 2 ? i * 5 + k : k * 5 + i)); return s % 2 ? r.reverse() : r; }; // s：0上から 1下から 2左から 3右から
+  const towers = (g, p) => { let m = 0; return lineAt(p).filter(i => { if (g[i] <= m) return false; m = g[i]; return true; }); }, litN = (d, p) => towers(d.g, p).filter(i => d.l[i]).length, rawN = (d, p) => lineAt(p).filter(i => d.l[i]).length;
+  const same = (d, p) => { let m = 0, n = 0; lineAt(p).forEach(i => { if (d.g[i] >= m) { m = d.g[i]; n += d.l[i]; } }); return n; };
+  const sorted = (d, f) => d.at.map(x => [f(x.p), x.c]).sort((x, y) => x[0] - y[0]);
+  def('skyline12', 'dark', { kin: 'skyline', ok: not(len(3, 4), ['にんぎょう', 'はこにわ', 'あかり', 'たかさ', 'いしの']),
+    gen(a, R, { K }) { const c = [...a], L = c.length, dc = fill(R, K, c, 2); for (let t = 0; t < 3000; t++) { // e：同じ高さの塔も見えるとしたときの数。どちらで数えても同じ人形だけを使う
+
+      const g = seq(5).flatMap(() => R.shuffle([1, 2, 3, 4, 5])), l = g.map(() => (R.int(0, 99) < 62 ? 1 : 0)), d = { g, l }, by = {};
+      R.shuffle(seq(20).map(i => [i >> 2 > 4 ? 0 : i % 4, i >> 2])).forEach(p => { const n = litN(d, p), e = same(d, p); if (e === n && rawN(d, p) > Math.max(n, 1)) (by[n] = by[n] || []).push(p); });
+      const ns = R.shuffle(Object.keys(by).map(Number).filter(n => n)).slice(0, L).sort((x, y) => x - y); if (ns.length < L || (by[0] || []).length < 2) continue;
+      d.at = ns.map((n, i) => ({ p: by[n][0], c: c[i] })); if (new Set(d.at.map(x => x.p[0])).size < 2) continue;
+      const w = f => { const v = sorted(d, f); return new Set(v.map(x => x[0])).size === L ? v.map(x => x[1]).join('') : ''; }; if (w(p => rawN(d, p)) === a || w(p => towers(g, p).length) === a || w(p => { let m = 0; return lineAt(p).filter(i => l[i] && g[i] > m && (m = g[i])).length; }) === a) continue; d.at = R.shuffle(d.at.concat(dc.map((x, i) => ({ p: by[0][i], c: x })))); // 灯りが1つも見えない人形は、おとり。灯りだけ・塔だけを数えても、灯りの無い塔を忘れても、答えにならない
+      return d; } return null; },
+    solve: d => { const v = sorted(d, p => litN(d, p)).filter(x => x[0]); return new Set(v.map(x => x[0])).size === v.length ? [v.map(x => x[1]).join('')] : []; },
+    hints(d, a) { const x = d.at.find(q => litN(d, q.p) === 0), z = d.at.find(q => litN(d, q.p)), n = towers(d.g, z.p).length, m = litN(d, z.p); return ['夜は、灯りの無い塔が、闇にまぎれて見えない。見えないだけで、塔はそこに立っている。', `カメラを手で覆うと、夜になる。人形「${z.c}」から見える塔は、低い塔が高い塔に隠れて、${n}つ。そのうち、灯りがあるのは${m}つ。人形「${x.c}」の前の灯りは、ぜんぶ、灯りの無い高い塔のかげなので、「${x.c}」はだまっている。昼に高さ、夜に灯りを確かめ、見える灯りの少ない人形から順に、字を読む。`, head(a)]; },
+    view(d, h, th) { const C = 40, O = 42, S = O * 2 + C * 5, sd = d.at.map(x => x.p[0]), y0 = sd.includes(0) ? 0 : 28, y1 = sd.includes(1) ? S : S - 32, col = ['', '#f3ead2', '#e6d3a6', '#d3b478', '#b38c4d', '#8a6431'];
+      const cell = d.g.map((v, i) => { const x = O + (i % 5) * C, y = O + Math.floor(i / 5) * C, q = v * 1.6; return `<g class="${d.l[i] ? 'li_b12' : ''}"><rect class="tw_b12" x="${f1(x + 2 - q / 2)}" y="${f1(y + 2 - q)}" width="${C - 5}" height="${C - 5}" rx="3" fill="${col[v]}" stroke="#5b4327"/><text class="hi_b12" x="${f1(x + C / 2 - 1 - q / 2)}" y="${f1(y + C / 2 + 5 - q)}" text-anchor="middle" font-size="17" font-weight="700" fill="${v > 3 ? '#fffaf0' : '#3b2a16'}">${v}</text>${d.l[i] ? `<circle class="la_b12" cx="${f1(x + C / 2 - 1 - q / 2)}" cy="${f1(y + C / 2 - 1 - q)}" r="8"/>` : ''}</g>`; }).join('');
+      const doll = d.at.map(({ p: [s, k], c }) => { const m = O + k * C + C / 2, x = s < 2 ? m : s === 2 ? 17 : S - 17, y = s === 0 ? 17 : s === 1 ? S - 17 : m; return `<g class="dl" data-toy="cs_sky"><rect x="${s < 2 ? O + k * C : O}" y="${s < 2 ? O : O + k * C}" width="${s < 2 ? C : C * 5}" height="${s < 2 ? C * 5 : C}" class="ln"/><path d="M0 -22l6 7h-12z" transform="translate(${x} ${y}) rotate(${[180, 0, 90, 270][s]})" fill="#b4552d"/><circle cx="${x}" cy="${y}" r="15" fill="#fffaf0" stroke="#b4552d" stroke-width="2"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-size="18" font-weight="700" fill="#3b2a16">${h.esc(c)}</text></g>`; }).join('');
+      return say(th, '箱庭を囲む、石の人形。灯りの見える人形だけが、見える数の少ない順に、口を開く。') + wrap('skyline12', svg(S, S, `<rect class="gd_b12" x="${O - 4}" y="${O - 8}" width="${C * 5 + 6}" height="${C * 5 + 10}" rx="4"/>${cell}${doll}`, '塔の箱庭と、まわりの人形', 'cs-sky').replace(`viewBox="0 0 ${S} ${S}" width="${S}" height="${S}"`, `viewBox="0 ${y0} ${S} ${y1 - y0}" width="${S}" height="${y1 - y0}"`) + '<p class="cs-sm">数字は、塔の高さ。</p>'); } });
+  ON.skyline12 = night();
+
+  // ---- shadow の別版：ランプは描かれていない。夜ごとの、杭の影を逆へのばすと、ランプの置かれた石で交わる ----
+  const SX = i => 33 + (i % 5) * 58.5, SY = i => 33 + Math.floor(i / 5) * 57, PX = i => 62 + (i % 4) * 58.5, PY = i => 61.5 + Math.floor(i / 4) * 57, ang = (x, y) => Math.round(Math.atan2(y, x) * 180 / Math.PI), dif = (p, q) => Math.abs(((p - q) % 360 + 540) % 360 - 180);
+  const lampAt = (d, n) => seq(20).filter(i => d.p.every((q, j) => dif(n[j][0], ang(PX(q) - SX(i), PY(q) - SY(i))) < 7)), W8 = ['右', '右ななめ下', '下', '左ななめ下', '左', '左ななめ上', '上', '右ななめ上'];
+  def('shadow12', 'dark', { kin: 'shadow', ok: not(noDbl(3, 5), ['すなはま', 'ランプ', 'とうだい', 'かげの', 'みぎ', 'ひだり']),
+    gen(a, R, { K }) { const c = [...a], u = uniq(c); for (let t = 0; t < 200; t++) {
+      const p = R.shuffle(seq(12)).slice(0, 4), xs = p.map(i => i % 4), ys = p.map(i => Math.floor(i / 4)); if (Math.max(...xs) - Math.min(...xs) < 2 || Math.max(...ys) - Math.min(...ys) < 2 || uniq(xs).length < 3) continue;
+      const nt = i => p.map(q => { const x = PX(q) - SX(i), y = PY(q) - SY(i); return [ang(x, y), Math.round(Math.min(62, 16 + Math.hypot(x, y) * 0.26))]; });
+      const good = seq(20).filter(i => { const n = nt(i); return seq(20).every(j => j === i || p.filter((q, k) => dif(n[k][0], ang(PX(q) - SX(j), PY(q) - SY(j))) > 13).length >= 2); }); if (good.length < u.length + 3) continue;
+      const at = R.shuffle(good).slice(0, u.length), dc = fill(R, K, c, 20); let k = 0; return { p, g: seq(20).map(i => (at.includes(i) ? u[at.indexOf(i)] : dc[k++])), n: c.map(x => nt(at[u.indexOf(x)])), s: R.int(0, 7) * 45 + 20 }; } return null; },
+    solve: d => { let o = ['']; d.n.forEach(n => { const h = lampAt(d, n); o = o.flatMap(w => h.map(i => w + d.g[i])); }); return o; },
+    hints(d, a) { const n = d.n[0], w = n.map(x => W8[Math.round(((x[0] + 360) % 360) / 45) % 8]); return ['昼の影は、どの杭も同じ向き。夜の影は、杭ごとに向きがちがう。夜の灯りは、ずっと近くにある。', `カメラを手で覆うと1夜目になり、はなして、また覆うと2夜目になる。1夜目、${d.p[0] === Math.min(...d.p) ? 'いちばん上の段の杭の影は' : '影のひとつは'}${w[0]}へ伸びている。ランプは、その反対側。2本の影を杭から逆へのばして、交わる所の石が、ランプの置かれた石。夜の順に、石の字を読む。`, head(a)]; },
+    view(d, h, th) { const sh = (q, an, l) => `<path transform="translate(${PX(q)} ${PY(q)}) rotate(${an})" d="M0 -5L${l} -8V8L0 5z"/>`;
+      return say(th, '砂浜の、石と杭。夜ごとに、どれかの石へ置かれるランプは、描かれていない。') + wrap('shadow12', svg(300, 238, `<rect class="sn_b12" width="300" height="238" rx="6"/>${d.g.map((_, i) => `<ellipse class="st_b12" cx="${SX(i)}" cy="${SY(i)}" rx="19" ry="17"/>`).join('')}<g class="dy_b12">${d.p.map(q => sh(q, d.s, 24)).join('')}</g>${d.n.map(n => `<g class="nt_b12">${d.p.map((q, j) => sh(q, n[j][0], n[j][1])).join('')}</g>`).join('')}${d.p.map(q => `<circle cx="${PX(q)}" cy="${PY(q)}" r="7.5" fill="#a8743f" stroke="#4d3117" stroke-width="2.5"/>`).join('')}${d.g.map((c, i) => `<text x="${SX(i)}" y="${SY(i) + 7}" text-anchor="middle">${h.esc(c)}</text>`).join('')}`, '砂浜の石と杭') + `<p class="ni_b12" data-i="-1">${d.n.map((_, i) => `<i>${i + 1}夜目</i>`).join('')}</p>`); } });
+  ON.shadow12 = night((b, on) => { if (!on) return; const p = b.querySelector('.ni_b12'), g = b.querySelectorAll('.nt_b12'), i = (+p.dataset.i + 1) % g.length; p.dataset.i = i; g.forEach((e, k) => e.classList.toggle('at_b12', k === i)); p.querySelectorAll('i').forEach((e, k) => e.classList.toggle('at_b12', k === i)); });
+
+  addAny(`ghosts12|日なたのインク|光るインクの紙|光るインクで書いた紙と、窓のカーテン。|窓ぎわに、字の紙が置いてある。「光るインク。日に当てること」と、びんの札にある。|4
+mix12|分かれた絵の具|2色のびんと紙|2色に分かれたびんと、しみのついた紙。|びんが並んでいる。だれも長いあいださわっていないらしく、どれも2色に分かれている。|3
+depth12|大小の提灯|提灯の広場の絵|夜祭りの広場につるした、大小の提灯。見物の人は、手前から奥へ歩いていく。|夜祭りの広場の絵がある。提灯は、大きいのも小さいのも、まぜてつるしてある。|4
+price12|積みあげた荷物|はかりと荷物|はかりに積んだ荷物と、中身の札。|はかりの上に、荷物が積んである。そばを通っただけで、ぐらりとした。|3
+receipt12|3色のレシート|3色のレシート|3色のインクで打ったレシートが2枚。片方は、名前が破れている。|レシートが2枚ある。わきに、勉強で使う、色つきの透けた下じきが重ねてある。|5
+sora12|朝から夜まで|町の影絵|町の影絵。題は「朝から夜まで」。|町の影絵が、掛けてある。題のわりに、描いてあるのは昼の町だけに見える。|3
+spots12|暗い切れはし|港町の絵|港町の絵と、写真の切れはし。|港町の絵が、掛けてある。わきの写真の切れはしは、どれもひどく暗い。|3
+skyline12|灯りの箱庭|塔の箱庭|箱庭を囲む、石の人形。灯りの見える人形だけが、見える数の少ない順に、口を開く。|塔の並んだ箱庭がある。豆電球が入っているのは、塔のうちの、いくつかだけらしい。|5
+shadow12|描かれないランプ|砂浜の杭の絵|砂浜の、石と杭。夜ごとに、どれかの石へ置かれるランプは、描かれていない。|砂浜の絵がある。杭の影が、どれも長く伸びている。|4`);
 }
 
 { // ==== 担当D ====
