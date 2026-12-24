@@ -1,7 +1,7 @@
 // 既存の謎に、端末の機能を足した別版（2026-12-24）。元の謎と同じ話には出ない（kin）。名前の末尾は 12
 import { head, MECH } from './mech.js';
 import { BANK } from './words.js';
-import { def as def7, ON, addAny, wrap, fill, say, seq, len, later, COL, MORE, DRIVE, GRP, NEED, LAB, emit } from './mech7.js';
+import { def as def7, ON, addAny, wrap, fill, say, seq, len, later, COL, board, LAB, GRP, NEED, DRIVE, emit, MORE } from './mech7.js';
 import { TOYS } from '../ui/toy.js';
 
 // 既存の謎に、端末の機能を足した別版（2026-12-24）。書き方は mech8.js と同じ。どれも kin に元の謎の id を書く（同じ話には、元の謎と両方は出ない）
@@ -396,6 +396,156 @@ sora12|朝から夜まで|町の影絵|町の影絵。題は「朝から夜ま�
 spots12|暗い切れはし|港町の絵|港町の絵と、写真の切れはし。|港町の絵が、掛けてある。わきの写真の切れはしは、どれもひどく暗い。|3
 skyline12|灯りの箱庭|塔の箱庭|箱庭を囲む、石の人形。灯りの見える人形だけが、見える数の少ない順に、口を開く。|塔の並んだ箱庭がある。豆電球が入っているのは、塔のうちの、いくつかだけらしい。|5
 shadow12|描かれないランプ|砂浜の杭の絵|砂浜の、石と杭。夜ごとに、どれかの石へ置かれるランプは、描かれていない。|砂浜の絵がある。杭の影が、どれも長く伸びている。|4`);
+}
+
+{ // ==== 担当C ====
+  // 既存の謎に、端末の機能を足した別版6種：stars12 船の丸窓／strata12 砂の箱／compass12 北をささない羅針盤／rail12 つり革／mirror12 いびつなつぼ／strings12 ガラスの笛
+  // ヒントの文に、答えの言葉がたまたま入る盤は作らない
+  const def = (id, sense, o) => def7(id, sense, { ...o, gen: (a, R, ctx, lv, th) => { const d = o.gen(a, R, ctx, lv, th); return d && o.hints(d, a).slice(0, 2).some(t => t.includes(a)) ? null : d; } });
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), RD = Math.PI / 180, f1 = v => +v.toFixed(1), sum = a => a.reduce((x, y) => x + y, 0);
+  const btn = (toy, attr, t, label = '') => `<button type="button" class="cs-btn" data-toy="${toy}" ${attr}${label ? ` aria-label="${label}"` : ''}>${t}</button>`;
+  const other = (a, R, ctx) => R.shuffle(ctx.dict.list.map(e => e.kana)).find(w => ctx.K.ok(w) && [...w].length === [...a].length && w !== a);
+
+  // 端末を回した角度（右が＋、-180〜180）。画面が自動で回ったぶんは引いて、いつも「画面から見た傾き」にそろえる
+  LAB.rollc12 = '📱 回す'; GRP.rollc12 = 't'; NEED.add('rollc12');
+  DRIVE.rollc12 = b => { const s = /iP(hone|ad|od)|Mac/.test(navigator.userAgent) ? -1 : 1; return DRIVE.mot(b, a => { if (Math.hypot(a.x, a.y) < 4) return; const v = 180 - Math.atan2(-a.x * s, -a.y * s) * 180 / Math.PI + ((window.screen && screen.orientation && screen.orientation.angle) || 0); emit(b, ((v % 360) + 540) % 360 - 180); }); };
+
+  // ==== 星座の札 → 船の丸窓：窓に貼った紙の星は、窓といっしょに傾く。空の星は、傾かない ====
+  const GR = seq(36).map(i => [i % 6, Math.floor(i / 6)]).filter(([x, y]) => Math.hypot(x - 2.5, y - 2.5) < 2.75), SP = 41;
+  const spots = d => { const at = new Map(d.s.map((s, i) => [s.x + ',' + s.y, i])); return d.s.map(s => d.p.map(([x, y]) => at.get(`${s.x + x - d.p[0][0]},${s.y + y - d.p[0][1]}`))).filter(o => o.every(i => i !== undefined)); };
+  const word = (d, o) => o.map(i => d.s[i].c).join('');
+  def('stars12', 'rollc12', { kin: 'stars', ok: len(3, 5),
+    gen(a, R, ctx) {
+      const c = [...a], L = c.length, f = other(a, R, ctx); if (!f) return null; const inG = (x, y) => GR.some(g => g[0] === x && g[1] === y);
+      for (let t = 0; t < 300; t++) {
+        const p = [[R.int(0, 3), R.int(0, 3)]]; for (let q = 0; q < 40 && p.length < L; q++) { const n = [R.int(0, 3), R.int(0, 3)], l = p[p.length - 1], m = Math.abs(n[0] - l[0]) + Math.abs(n[1] - l[1]); if (m && m < 4 && !p.some(z => z[0] === n[0] && z[1] === n[1]) && !p.some(z => z !== l && Math.abs((n[0] - l[0]) * (z[1] - l[1]) - (n[1] - l[1]) * (z[0] - l[0])) < 0.01)) p.push(n); }
+        if (p.length < L) continue;
+        const of = R.shuffle(seq(81).map(i => [i % 9 - 4, Math.floor(i / 9) - 4]).filter(([i, j]) => p.every(([x, y]) => inG(x + i, y + j)))), A = of[0], B = of.find(o => A && !p.some(([x, y]) => p.some(([u, v]) => x + o[0] === u + A[0] && y + o[1] === v + A[1]))); if (!A || !B) continue;
+        const pp = R.shuffle(seq(L)).slice(0, 2), s = p.map(([x, y], i) => ({ x: x + A[0], y: y + A[1], c: c[i], g: 0 })).concat(p.map(([x, y], i) => ({ x: x + B[0], y: y + B[1], c: [...f][i], g: pp.includes(i) ? 1 : 0 })));
+        const n = Math.min(7, 18 - s.length), dc = fill(R, ctx.K, [...a, ...f], n); R.shuffle(GR.filter(([x, y]) => !s.some(z => z.x === x && z.y === y))).slice(0, n).forEach(([x, y], i) => s.push({ x, y, c: dc[i], g: i % 2 }));
+        const d = { p, s: R.shuffle(s) }; if (spots(d).length === 2 && ![0, 1].some(g => d.s.filter(z => z.g === g).map(z => z.c).join('').includes(a)) && !d.s.filter(z => !z.g).concat(d.s.filter(z => z.g)).map(z => z.c).join('').includes(a)) return d;
+      } return null;
+    },
+    // 札の形になる並びは2つ。そのうち、窓に貼った紙（g）がまざらないほうが、本物の星座
+    solve: d => spots(d).filter(o => o.every(i => !d.s[i].g)).map(o => word(d, o)),
+    near: d => { const o = spots(d).find(o => o.some(i => d.s[i].g)); return o ? [word(d, o), 'その形には、紙の星がまざっている。'] : ['', '']; },
+    hints: (d, a) => { const r = d.s.find(s => s.g), o = spots(d); return ['船がゆれると、窓は船といっしょに傾く。窓のむこうの海と空は、どうだろう。', `窓を傾けて、星の動きを見る。「${r.c}」は、窓といっしょに動くから、窓に貼った紙。海と同じで動かないのが、本物の星。札と同じ形は2か所にあり、太い丸は「${o.map(x => d.s[x[0]].c).join('」か「')}」。本物の星だけでできているほうを、太い丸から線の順に読む。`, head(a)]; },
+    view: (d, h, th) => {
+      const st = g => d.s.filter(s => s.g === g).map(s => { const x = f1((s.x - 2.5) * SP), y = f1((s.y - 2.5) * SP - 6); return `<g class="cs-star" data-toy="cs_star"><circle cx="${x}" cy="${y}" r="20" fill="transparent"/><circle class="s" cx="${x}" cy="${y}" r="15.5"/><text x="${x}" y="${y + 7}" text-anchor="middle">${h.esc(s.c)}</text></g>`; }).join('');
+      const xs = d.p.map(p => p[0]), ys = d.p.map(p => p[1]), c = 19, w = Math.max(...xs) - Math.min(...xs), hh = Math.max(...ys) - Math.min(...ys), P = d.p.map(([x, y]) => [(x - Math.min(...xs)) * c + 12, (y - Math.min(...ys)) * c + 12]);
+      const card = `<svg viewBox="0 0 ${w * c + 24} ${hh * c + 24}" width="${w * c + 24}" height="${hh * c + 24}" role="img" aria-label="星座の札"><path d="M${P.map(p => p.join(' ')).join('L')}"/>${P.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="${i ? 4.5 : 8.5}"${i ? '' : ' class="b"'}/>`).join('')}</svg>`;
+      return say(th, '船の丸窓と、星座の札。窓のガラスに、紙の星を貼った子がいるという。') + `<div class="cd_c12">${card}</div>` + wrap('stars12', `<svg class="cs-svg pw_c12" viewBox="-146 -146 292 292" width="286" height="286" role="img" aria-label="船の丸窓"><clipPath id="pwc12"><circle r="131"/></clipPath><g clip-path="url(#pwc12)"><g class="sk"><rect x="-220" y="-220" width="440" height="440" fill="#141c3c"/><path d="M-220 113H220V220H-220z" fill="#2f6a86"/><path d="M-220 113H220" stroke="#9fd0df" stroke-width="2.5"/><path d="M-60 121h26M10 124h34M-18 129h18" stroke="#9fd0df" stroke-width="2"/>${st(0)}</g><g class="gs"><path d="M-104 -60Q-88 -96 -52 -110" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="8" stroke-linecap="round"/>${st(1)}</g></g><g class="gs"><circle r="137" fill="none" stroke="#b98a3a" stroke-width="14"/><circle r="130" fill="none" stroke="#6d4a1c" stroke-width="2"/><circle r="144" fill="none" stroke="#6d4a1c" stroke-width="2"/>${seq(8).map(i => `<circle cx="${f1(Math.sin(i * 45 * RD) * 137)}" cy="${f1(-Math.cos(i * 45 * RD) * 137)}" r="4.6" fill="#6d4a1c"/>`).join('')}<path d="M-9 -146h18v18h-18z" fill="#6d4a1c"/></g></svg>`, `<span class="rw_c12">↺ <input type="range" data-toyin="cs_tiltc12" min="-32" max="32" value="0" aria-label="窓の傾き"> ↻</span>`);
+    } });
+  // 指のときは窓が、端末を回したときは（窓は端末にくっついているので）空のほうが、画面の上で動く
+  const port = (b, v, dev) => { const e = b.querySelector('.pw_c12'); e.style.setProperty('--g', `${dev ? 0 : v}deg`); e.style.setProperty('--k', `${dev ? -v : 0}deg`); };
+  ON.stars12 = (b, v) => { if (v == null) return; const a = clamp(v, -40, 40); port(b, a, true); const i = b.querySelector('input'); if (i) i.value = a; };
+  TOYS.cs_tiltc12 = el => port(el.closest('.cs-sens'), +el.value, false);
+
+  // ==== 地層 → 砂の箱：平らにならした砂が、ななめに重なっている。傾いていたのは、箱のほう ====
+  const TH = 10, HW = 80, tn = n => Math.tan(n * TH * RD), SAND = ['#d9b36c', '#b98350', '#ecd9a6', '#9c6b4a', '#cfa07a', '#e6c27a', '#a88a5c'];
+  const stack = s => { const c = [8 + HW * Math.abs(tn(s[0]))]; for (let i = 1; i < s.length; i++) { const q = Math.abs(tn(s[i]) - tn(s[i - 1])); c.push(c[i - 1] + Math.max(8 + HW * q, 33 - 34 * q)); } const e = Math.abs(tn(s[s.length - 1])); return { c, H: c[c.length - 1] + Math.max(HW * e + 8, 34) }; };
+  // 積み木を n 個はさんだ箱の形（n>0 左の下、n<0 右の下）。k＝大きさの割合
+  const bricks = (n, W, x0, T) => { const m = Math.abs(n), a = m * TH * RD, w = W * 0.24, bh = (W * Math.cos(a) - w * 0.6) * Math.tan(a) / (m || 1), cx = x0 - Math.sign(n) * (W / 2 * Math.cos(a) - w / 2 - 1); return seq(m).map(i => `<rect x="${f1(cx - w / 2)}" y="${f1(T - bh * (i + 1))}" width="${f1(w)}" height="${f1(bh)}" fill="#c8553d" stroke="#5a2114" stroke-width="${W > 100 ? 2 : 1.2}"/>`).join(''); };
+  const poseB = (n, W, H, xm, T) => { const a = n * TH * RD, x0 = xm - Math.sin(a) * H / 2; return { x0, t: [f1(x0), f1(T - Math.abs(Math.sin(a)) * W / 2), n * TH] }; };
+  const BT = 292;
+  def('strata12', 'rollc12', { kin: 'strata', ok: len(3, 5),
+    gen(a, R, { K }) {
+      const c = [...a], u = [...new Set(c)], n = Math.max(5, u.length + 1), dc = fill(R, K, c, n - u.length);
+      for (let t = 0; t < 400; t++) { const s = R.shuffle([-3, -2, -1, 0, 1, 2, 3]).slice(0, n); if (stack(s).H > 232) continue; const g = R.shuffle(u.concat(dc)), m = c.map(x => s[g.indexOf(x)]); if (Math.max(...m) < 1 || Math.min(...m) > -1 || g.join('').includes(a)) continue; return { g, s, m }; } return null;
+    },
+    // 絵と同じだけ傾けた箱の中で、水平になる砂の面は1つだけ
+    solve: d => [d.m.map(k => d.g[d.s.indexOf(k)]).join('')],
+    near: d => { const r = d.m.map(k => d.g[d.s.indexOf(-k)]); return r.every(Boolean) && r.join('') !== d.m.map(k => d.g[d.s.indexOf(k)]).join('') ? [r.join(''), '傾きが、左右逆らしい。'] : ['', '']; },
+    hints: (d, a) => { const k = d.m[0]; return ['「平らにならした」はずの砂が、ななめに重なっている。ななめだったのは、砂のほうだろうか。', `砂を平らにならしたとき、箱が傾いていた。絵は、そのときの箱の置き方。1枚目の絵は、積み木が${k ? `${k > 0 ? '左' : '右'}の下に${Math.abs(k)}つ` : '無い'}。箱を同じように傾けて、台と平行になった砂の面の、札の字を取る。絵の順に読む。`, head(a)]; },
+    view: (d, h, th) => {
+      const { c, H } = stack(d.s), n = d.s.length, L = d.m.length, ln = i => [-HW, f1(-(c[i] - HW * tn(d.s[i]))), HW, f1(-(c[i] + HW * tn(d.s[i])))], cw = L === 4 ? 72 : 90;
+      const mini = k => { const W = 40, h2 = 34, T = 54, p = poseB(k, W, h2, 38, T); return `<b><svg viewBox="0 0 76 60" width="${cw - 6}" height="${Math.round((cw - 6) * 60 / 76)}" role="img" aria-label="箱の置き方の絵"><path d="M2 ${T + 1.5}H74" stroke="#7a5330" stroke-width="3"/>${bricks(k, W, p.x0, T)}<path transform="translate(${p.t[0]} ${p.t[1]}) rotate(${p.t[2]})" d="M-20 -34V0H20V-34" fill="#eef4f4" stroke="#3d5560" stroke-width="2.6"/></svg></b>`; };
+      const body = seq(n).reverse().map(i => { const l = ln(i); return `<path d="M${l[0]} ${l[1]}L${l[2]} ${l[3]}V0H${-HW}z" fill="${SAND[i % 7]}" stroke="#5d3d22" stroke-width="1.6"/>`; }).join('');
+      const tile = i => { const dq = i < n - 1 ? tn(d.s[i + 1]) - tn(d.s[i]) : 0, x = Math.sign(dq) * 46, y = -(c[i] + x * tn(d.s[i])); return `<g transform="translate(${f1(x)} ${f1(y)}) rotate(${-d.s[i] * TH})"><rect x="-14" y="-27" width="28" height="26" rx="3" fill="#fffdf6" stroke="#33291c" stroke-width="1.6"/><text y="-7" text-anchor="middle">${h.esc(d.g[i])}</text></g>`; };
+      return say(th, '砂の箱。砂を足しては平らにならし、札を1枚ずつ、のせていったという。') + `<p class="mm7 bx_c12">${d.m.map(mini).join('')}</p>` + wrap('strata12', `<svg class="cs-svg sb_c12" data-h="${f1(H)}" data-k="0" viewBox="0 0 300 ${BT + 10}" width="290" height="${Math.round((BT + 10) * 290 / 300)}" role="img" aria-label="砂の入ったガラスの箱"><g class="rt"><path d="M-80 ${BT}H380V${BT + 90}H-80z" fill="#a97a4c"/><path d="M-80 ${BT}H380" stroke="#5d3d22" stroke-width="3"/><g class="bk"></g><g class="bx" style="transform:translate(150px,${BT}px)">${body}${seq(n).map(tile).join('')}<path d="M${-HW} ${-f1(H)}V0H${HW}V${-f1(H)}" fill="none" stroke="#3d5560" stroke-width="5" stroke-linejoin="round"/></g></g></svg>`, `${btn('cs_brickc12', 'data-k="1"', '🧱 左', '左の下に積み木')} ${btn('cs_brickc12', 'data-k="-1"', '右 🧱', '右の下に積み木')}`);
+    } });
+  const box = (b, n, dev) => { const e = b.querySelector('.sb_c12'), p = poseB(n, HW * 2, +e.dataset.h, 150, BT); e.dataset.k = n; e.querySelector('.bx').style.transform = `translate(${p.t[0]}px,${p.t[1]}px) rotate(${p.t[2]}deg)`; e.querySelector('.bk').innerHTML = bricks(n, HW * 2, p.x0, BT); e.querySelector('.rt').style.transform = dev ? `translateY(-22px) rotate(${-n * TH}deg) scale(.8)` : ''; };
+  ON.strata12 = (b, v) => { if (v == null) return; const n = clamp(Math.round(v / TH), -3, 3); if (n !== +b.querySelector('.sb_c12').dataset.k || !b._dev) { b._dev = true; box(b, n, true); } };
+  TOYS.cs_brickc12 = el => { const b = el.closest('.cs-sens'); b._dev = false; box(b, clamp(+b.querySelector('.sb_c12').dataset.k + +el.dataset.k, -3, 3), false); };
+
+  // ==== 羅針盤 → 北をささない羅針盤：砂の下の磁石へ、針がひかれる ====
+  const CP = 52, CN = 5, CS = CP * CN, mid = i => [(i % CN + 0.5) * CP, (Math.floor(i / CN) + 0.5) * CP], ang = (p, q) => ((Math.atan2(q[0] - p[0], p[1] - q[1]) / RD) + 360) % 360;
+  // 羅針盤は、低いほうへすべる。今ある所から動きはじめる
+  LAB.slidec12 = '📱 傾き'; GRP.slidec12 = 't'; NEED.add('slidec12');
+  DRIVE.slidec12 = b => { let z = null, o; return DRIVE.ori(b, e => { if (!z) { z = [e.gamma, e.beta]; o = b.querySelector('.sn_c12').dataset.vjj.split(',').map(Number); } emit(b, [o[0] + (e.gamma - z[0]) / 34, o[1] + (e.beta - z[1]) / 34]); }); };
+  def('compass12', 'slidec12', { kin: 'compass',
+    gen(a, R, { K }) { for (let t = 0; t < 80; t++) { const d = board(a, R, K, CN * CN, false), s = R.pick([6, 8, 16, 18, 12]); if (d.at.includes(s)) continue; const p = [s, ...d.at].map(mid), q = ang(p[0], p[1]); if (q < 50 || q > 310 || p.some((x, i) => i && Math.hypot(x[0] - p[i - 1][0], x[1] - p[i - 1][1]) < CP * 1.9)) continue; return { ...d, s }; } return null; },
+    hints: (d, a) => { const q = ang(mid(d.s), mid(d.at[0])), D = ['上', '右ななめ上', '右', '右ななめ下', '下', '左ななめ下', '左', '左ななめ上'][Math.round(q / 45) % 8]; return ['羅針盤の針は、ほんとうは北をさす。この針は、輪の「北」を向いていない。砂の下に、何かある。', `針は、砂の下の磁石にひかれている。はじめに針がさしているのは、${D}のほう。針の向くほうへ羅針盤を動かしていくと、真上で針がくるくる回って、磁石が1つ掘り出せる。すると針は、次の磁石をさす。針が北へもどるまで、掘り出した順に、その場所の字を読む。`, head(a)]; },
+    view: (d, h, th) => { const p = mid(d.s); return say(th, '砂に書いた字と、おかしな羅針盤。') + wrap('compass12', `<div class="sn_c12" data-drjj="1" data-vjj="${f1(p[0] / CS * 1000) / 1000},${f1(p[1] / CS * 1000) / 1000}" data-s="${d.s}" data-at="${d.at.join()}" data-i="0">${d.g.map(c => `<b>${h.esc(c)}</b>`).join('')}<div class="cp_c12" style="left:${p[0]}px;top:${p[1]}px"><svg viewBox="-42 -42 84 84" width="84" height="84" role="img" aria-label="羅針盤"><circle r="33" fill="#fff" fill-opacity=".12" stroke="#8a6a2c" stroke-width="8"/><circle r="37.5" fill="none" stroke="#4b3512" stroke-width="1.5"/><circle r="28.5" fill="none" stroke="#4b3512" stroke-width="1.5"/><path d="M0 -29l-5 7h10z" fill="#4b3512"/><circle cy="-34" r="7.5" fill="#fff6da" stroke="#4b3512"/><text y="-30.3" text-anchor="middle" font-size="10.5" font-weight="700" fill="#33220e">北</text><g class="nd" style="transform:rotate(${f1(ang(p, mid(d.at[0])))}deg)" data-a="${f1(ang(p, mid(d.at[0])))}"><path d="M0 -27L6 -12H-6z" fill="#c4312a" stroke="#5f120d"/><path d="M0 27L6 12H-6z" fill="#8d98a3" stroke="#3c444c"/></g></svg></div></div>`, `<span class="rw_c12">👆 ✥</span> ${btn('cs_buryc12', '', '⏮ はじめ')}`); } });
+  const needle = (b, a, spin) => { const n = b.querySelector('.nd'), o = +n.dataset.a, w = o + ((a - o) % 360 + 540) % 360 - 180 + (spin ? 720 : 0); n.dataset.a = w; n.classList.toggle('sp', !!spin); n.style.transform = `rotate(${f1(w)}deg)`; };
+  ON.compass12 = (b, v) => {
+    if (!v) return; const e = b.querySelector('.sn_c12'), x = clamp(v[0], 0.06, 0.94), y = clamp(v[1], 0.06, 0.94), at = e.dataset.at.split(',').map(Number), i = +e.dataset.i, p = [x * CS, y * CS], c = e.querySelector('.cp_c12'); e.dataset.vjj = `${x},${y}`; c.style.left = `${p[0]}px`; c.style.top = `${p[1]}px`; if (b._dig) return;
+    if (i >= at.length) { needle(b, 0); return; } const m = mid(at[i]); if (Math.hypot(p[0] - m[0], p[1] - m[1]) > 19) { needle(b, ang(p, m)); return; }
+    b._dig = setTimeout(() => { b._dig = 0; e.querySelectorAll('b')[at[i]].classList.add('dg'); e.dataset.i = i + 1; ON.compass12(b, e.dataset.vjj.split(',').map(Number)); }, 900); needle(b, ang(p, m), true);
+  };
+  TOYS.cs_buryc12 = el => { const b = el.closest('.cs-sens'), e = b.querySelector('.sn_c12'); clearTimeout(b._dig); b._dig = 0; e.dataset.i = 0; e.querySelectorAll('.dg').forEach(x => x.classList.remove('dg')); ON.compass12(b, mid(+e.dataset.s).map(v => v / CS)); };
+
+  // ==== 踏切の信号 → つり革の写真：列車が曲がると、つり革は反対へ振れる ====
+  const DX = [0, 1, 0, -1], DY = [-1, 0, 1, 0], RN = 5, RP = 47, ride = (d, sg) => { let x = d.x, y = d.y, q = d.q; return d.t.map(t => { q = (q + t * sg + 4) % 4; x += DX[q]; y += DY[q]; return x < 0 || y < 0 || x >= RN || y >= RN ? -1 : y * RN + x; }); };
+  // 車内の絵：k＝つり革の振れ（-1 左・0 まっすぐ・1 右）
+  const strap = (k, w) => `<svg class="st_c12" viewBox="0 0 58 54" width="${w}" height="${Math.round(w * 54 / 58)}" role="img" aria-label="車内のつり革"><rect x="1" y="1" width="56" height="52" rx="5" fill="#e8dcc0" stroke="#6b5236" stroke-width="2"/><rect x="7" y="21" width="44" height="22" rx="3" fill="#bfe0ee" stroke="#6b5236" stroke-width="1.5"/><path d="M2 8H56" stroke="#7b8790" stroke-width="4"/><g class="sw" style="transform:rotate(${-k * 30}deg)"><path d="M29 8V27" stroke="#8a5a2c" stroke-width="4"/><path d="M29 26L20.5 40H37.5z" fill="none" stroke="#c4312a" stroke-width="4" stroke-linejoin="round"/></g></svg>`;
+  const car = '<path d="M-9 11V-5Q-9 -15 0 -15Q9 -15 9 -5V11z" fill="#c4513a" stroke="#4a2018" stroke-width="2"/><path d="M-6 -4Q0 -12 6 -4L5 0H-5z" fill="#d6ecf7" stroke="#4a2018"/><path d="M-5 5H5" stroke="#f3d9a4" stroke-width="2.4"/>';
+  def('rail12', 'sway', { kin: 'rail',
+    gen(a, R, { K }) { const c = [...a]; for (let t = 0; t < 200; t++) { const d = { x: R.int(1, 3), y: R.int(1, 3), q: R.int(0, 3), t: c.map(() => (R.int(0, 1) ? 1 : -1)) }; if (new Set(d.t).size < 2) continue; const s = d.y * RN + d.x, p = ride(d, 1), w = ride(d, -1); if ([p, w].some(o => o.includes(-1) || o.includes(s)) || new Set(p).size < c.length) continue; const dc = R.shuffle(K.G.slice(0, 45).filter(x => !c.includes(x))); return { ...d, g: seq(RN * RN).map(i => (i === s ? '' : p.includes(i) ? c[p.indexOf(i)] : dc[i])) }; } return null; },
+    // t：＋1 右へ曲がる・−1 左へ曲がる。写真のつり革は、その反対へ振れている
+    solve: d => [ride(d, 1).map(i => d.g[i]).join('')],
+    near: d => [ride(d, -1).map(i => d.g[i]).join(''), 'つり革の振れたほうへ、曲がったのだろうか。'],
+    hints: (d, a) => { const p = ride(d, 1)[0]; return ['列車が曲がるとき、中に立っている人は、どちらへよろけるだろう。つり革も、同じほうへ振れる。', `試しに列車を曲げて、車内のつり革を見る。右へ曲がれば左へ、左へ曲がれば右へ振れる。1枚目の写真は${d.t[0] > 0 ? '左' : '右'}へ振れているので、列車は${d.t[0] > 0 ? '右' : '左'}へ曲がって「${d.g[p]}」の駅に着いた。左右は、走る列車から見た左右。写真1枚で1駅ずつ進み、着いた駅の字を順に読む。`, head(a)]; },
+    view: (d, h, th) => { const X = i => (i % RN + 0.5) * RP, Y = i => (Math.floor(i / RN) + 0.5) * RP, S = RN * RP; return say(th, '線路の図と、車内のつり革の写真。列車は、駅を出るたびに、右か左へ曲がったという。') + `<p class="mm7 ph_c12">${d.t.map(t => strap(-t, 44)).join('')}</p>` + wrap('rail12', `<svg class="cs-svg rl_c12" data-x="${d.x}" data-y="${d.y}" data-q="${d.q}" data-n="${[d.x, d.y, d.q].join()}" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}" role="img" aria-label="線路の図"><rect width="${S}" height="${S}" rx="8" fill="#dfe8c8"/>${seq(RN).map(k => [`M${RP / 2} ${(k + 0.5) * RP}H${S - RP / 2}`, `M${(k + 0.5) * RP} ${RP / 2}V${S - RP / 2}`].map(p => `<path d="${p}" stroke="#6b5236" stroke-width="7"/><path d="${p}" stroke="#f1e3c6" stroke-width="3" stroke-dasharray="4 4"/>`).join('')).join('')}${d.g.map((c, i) => `<circle cx="${X(i)}" cy="${Y(i)}" r="16" fill="${c ? '#fffdf6' : '#ffd98a'}" stroke="#6b5236" stroke-width="2.4"/>${c ? `<text x="${X(i)}" y="${Y(i) + 7}" text-anchor="middle">${h.esc(c)}</text>` : ''}`).join('')}<circle class="on" cx="${(d.x + 0.5) * RP}" cy="${(d.y + 0.5) * RP}" r="18" fill="none" stroke="#c4312a" stroke-width="4"/><g class="tr" style="transform:${pos(d.x, d.y, d.q)}">${car}</g></svg>`, `<span class="lv_c12">${strap(0, 60)}</span>${btn('cs_railc12', 'data-k="0"', '↰', '列車を左へ曲げる')} ${btn('cs_railc12', 'data-k="1"', '↱', '列車を右へ曲げる')} ${btn('cs_railc12', 'data-k="9"', '⏮')}`); } });
+  const pos = (x, y, q) => { const m = ((q % 4) + 4) % 4; return `translate(${(x + 0.5 - DX[m] * 0.5) * RP}px,${(y + 0.5 - DY[m] * 0.5) * RP}px) rotate(${q * 90}deg) scale(.8)`; }; // 駅の手前にとめて、着いた駅の字が読めるようにする
+  const train = (b, x, y, q, k) => { const e = b.querySelector('.rl_c12'); Object.assign(e.dataset, { x, y, q }); e.querySelector('.tr').style.transform = pos(x, y, q); const o = e.querySelector('.on'); o.setAttribute('cx', (x + 0.5) * RP); o.setAttribute('cy', (y + 0.5) * RP); b.querySelector('.lv_c12 .sw').style.transform = `rotate(${-k * 30}deg)`; };
+  ON.rail12 = (b, v) => { if (v == null) return; const e = b.querySelector('.rl_c12'), k = v ? 1 : -1, q = +e.dataset.q + k, m = ((q % 4) + 4) % 4, x = +e.dataset.x + DX[m], y = +e.dataset.y + DY[m]; if (x < 0 || y < 0 || x >= RN || y >= RN) { const t = e.querySelector('.tr'); if (t.animate) t.animate([{ opacity: 1 }, { opacity: 0.3 }, { opacity: 1 }], 260); return; } train(b, x, y, q, -k); };
+  TOYS.cs_railc12 = el => { const b = el.closest('.cs-sens'), k = +el.dataset.k; if (k < 9) ON.rail12(b, k); else { const [x, y, q] = b.querySelector('.rl_c12').dataset.n.split(',').map(Number); train(b, x, y, q, 0); } };
+
+  // ==== 鏡の間 → いびつなつぼ：左と右で、べつのつぼの半分どうしがつながっている。鏡を立てると、まるごとになる ====
+  // つぼの形：5つの高さの太さ（0〜2）。どの2つも、合わせて4つぶん以上ちがう12種
+  const POTS = ['20010', '12002', '22212', '00210', '12220', '00021', '20201', '20122', '22100', '01222', '02201', '00102'], wd = k => 8 + k * 11.5;
+  const HALF = POTS.map(p => { const x = [...p].map(k => wd(+k)), y = [4, 18, 33, 48, 62]; return `M0 1H${x[0]}V4${[1, 2, 3, 4].map(i => `C${x[i - 1]} ${y[i - 1] + 8} ${x[i]} ${y[i] - 8} ${x[i]} ${y[i]}`).join('')}V65H0`; });
+  const hf = (i, side, c = '') => `<path d="${HALF[i]}z"${side ? '' : ' transform="scale(-1 1)"'}${c ? ` class="${c}"` : ''}/>`;
+  def('mirror12', 'sway', { kin: 'mirror',
+    gen(a, R, { K }) { const c = [...a], L = c.length, o = R.shuffle(seq(12)), dc = fill(R, K, c, 12 - L), ch = c.concat(dc), slot = R.shuffle(seq(12)), z = Array(12); slot.forEach((p, i) => { z[p] = { s: o[i], c: ch[i] }; }); const at = slot.slice(0, L); if (new Set(at.map(p => p % 2)).size < 2 || at.every((p, i) => !i || p > at[i - 1])) return null; return { c: seq(6).map(i => ({ l: z[i * 2], r: z[i * 2 + 1] })), m: o.slice(0, L) }; },
+    solve: d => [d.m.map(m => d.c.flatMap(x => [x.l, x.r]).find(x => x.s === m).c).join('')],
+    hints: (d, a) => { const i = d.c.findIndex(x => x.l.s === d.m[0] || x.r.s === d.m[0]), s = d.c[i].l.s === d.m[0] ? '左' : '右'; return ['切り絵のつぼは、どれも左と右がそろっていない。紙のつぼは、どれも左と右が、ぴったり同じ。', `切り絵は、左半分と右半分が、べつべつのつぼ。まん中に鏡を立てて、片側だけを映すと、まるごとのつぼになる。紙のはじめのつぼは、${i < 3 ? '上' : '下'}の段の左から${i % 3 + 1}枚目の、${s}半分。その半分の下の字を取る。紙の順に読む。`, head(a)]; },
+    view: (d, h, th) => { const v = '-36 -2 72 70'; return say(th, 'いびつなつぼの切り絵と、手鏡がひとつ。') + `<p class="mm7 ms_c12">${d.m.map(m => `<b><svg viewBox="${v}" width="${d.m.length > 5 ? 42 : 48}" height="${d.m.length > 5 ? 40 : 46}" role="img" aria-label="つぼの紙">${hf(m, 0)}${hf(m, 1)}</svg></b>`).join('')}</p>` + wrap('mirror12', `<div class="kg_c12">${d.c.map(x => `<span><svg viewBox="${v}" width="82" height="80" role="img" aria-label="切り絵"><g class="n">${hf(x.l.s, 0)}${hf(x.r.s, 1)}</g><g class="l"><rect x="0" y="-2" width="36" height="70" class="gl"/>${hf(x.l.s, 0)}${hf(x.l.s, 1, 'rf')}</g><g class="r"><rect x="-36" y="-2" width="36" height="70" class="gl"/>${hf(x.r.s, 1)}${hf(x.r.s, 0, 'rf')}</g><path class="ax" d="M0 -2V68"/></svg><b>${h.esc(x.l.c)}</b><b>${h.esc(x.r.c)}</b></span>`).join('')}</div>`, `${btn('cs_mirc12', 'data-k="0" aria-pressed="false"', '◧ 🪞', '鏡に左を映す')} ${btn('cs_mirc12', 'data-k="1" aria-pressed="false"', '🪞 ◨', '鏡に右を映す')}`); } });
+  // 同じほうへもう一度で、鏡をどける
+  ON.mirror12 = (b, v) => { if (v == null) return; const k = v ? 'R' : 'L', n = b.dataset.m === k ? '' : k; b.dataset.m = n; b.querySelectorAll('[data-toy="cs_mirc12"]').forEach(x => x.setAttribute('aria-pressed', String(n === (x.dataset.k === '1' ? 'R' : 'L')))); };
+  TOYS.cs_mirc12 = el => ON.mirror12(el.closest('.cs-sens'), +el.dataset.k);
+
+  // ==== 竪琴の弦 → ガラスの笛：鳴るのは、水でも管でもなく、残った空気。長いほど低い ====
+  const AIR = r => 15 + r * 13, inv = (x, y) => (x < y ? -1 : 1);
+  def('strings12', 'blow', { kin: 'strings', ok: (w, c) => len(3, 6)(w, c) && new Set(w).size >= 3,
+    gen(a, R, { K }) {
+      const c = [...a], u = [...new Set(c)], n = Math.max(6, Math.min(7, u.length + 1)), g = R.shuffle(u.concat(fill(R, K, c, n - u.length))); // g[r]＝空気の短いほうから r 番目（高い音から）
+      for (let t = 0; t < 300; t++) {
+        const o = R.shuffle(seq(n)), p = o.map(r => ({ c: g[r], a: AIR(r), w: R.int(3, 14) * 5 })); if (new Set(p.map(x => x.w)).size < n || new Set(p.map(x => x.a + x.w)).size < n || p.some(x => x.a + x.w > 122)) continue;
+        // せんの無い3本：水の多い順でも、管の長い順でも（どちら向きでも）、鳴った音の高さと合わない
+        const op = R.shuffle(seq(n)).slice(0, 3), mix = f => { const q = [[0, 1], [0, 2], [1, 2]].map(([i, j]) => inv(p[op[i]].a, p[op[j]].a) * inv(f(p[op[i]]), f(p[op[j]]))); return new Set(q).size > 1; };
+        const far = f => Math.min(...[[0, 1], [0, 2], [1, 2]].map(([i, j]) => Math.abs(f(p[op[i]]) - f(p[op[j]])))) >= 12; if ((p.map(x => x.c).join('') + op.slice().sort((x, y) => x - y).map(i => p[i].c).join('')).includes(a) || !mix(x => x.w) || !mix(x => x.a + x.w) || !far(x => x.w) || !far(x => x.a + x.w)) continue;
+        return { p, op: op.sort((x, y) => x - y), m: c.map(x => g.indexOf(x)) }; // m：上から何本目の線か
+      } return null;
+    },
+    solve: d => { const s = d.p.slice().sort((x, y) => x.a - y.a); return [d.m.map(r => s[r].c).join('')]; },
+    near: d => { const s = d.p.slice().sort((x, y) => y.a - x.a), w = d.m.map(r => s[r].c).join(''), q = d.p.slice().sort((x, y) => x.a - y.a); return w === d.m.map(r => q[r].c).join('') ? ['', ''] : [w, '音の高い低いが、逆らしい。']; },
+    hints: (d, a) => { const s = d.p.slice().sort((x, y) => x.a - y.a); return ['水の多さだけでも、管の長さだけでも、鳴った音の高さは決まっていない。管の中で、水のほかに残っている物は。', `せんの無い3本を吹くと、水の上の空いた所が短い管ほど、高い音が出る。せんのある管も、同じはず。空いた所がいちばん短いのは「${s[0].c}」で、楽譜のいちばん上の線。そこから長い順に、下の線へ当てはめて、楽譜の点を左から読む。`, head(a)]; },
+    view: (d, h, th) => {
+      const n = d.p.length, g = 294 / n, rh = 15, SH = (n - 1) * rh + 22, y = r => 11 + r * rh, rk = i => d.p.filter(x => x.a < d.p[i].a).length, SX = 92, st = (x, w) => seq(n).map(r => `<path d="M${x} ${y(r)}h${w}" stroke="#a48b67" stroke-width="1.5"/>`).join('');
+      const tube = (x, i) => { const cx = f1(g * (i + 0.5)), T = 22, B = T + x.a + x.w, op = d.op.includes(i); return `<path d="M${cx - 12} ${T + x.a}V${B - 10}a12 10 0 0 0 24 0V${T + x.a}z" fill="#5fa9cc"/><path d="M${cx - 12} ${T}V${B - 10}a12 10 0 0 0 24 0V${T}" fill="#fff" fill-opacity=".25" stroke="#4d6d7c" stroke-width="2.6"/>${op ? `<g class="nt"><path d="M${cx - 9} 14q4.5 -7 9 0t9 0" fill="none" stroke="#c4312a" stroke-width="3" stroke-linecap="round"/></g>` : `<path d="M${cx - 10} ${T - 13}h20l-2.5 20h-15z" fill="#b98350" stroke="#5d3d22" stroke-width="1.6"/>`}<text x="${cx}" y="170" text-anchor="middle">${h.esc(x.c)}</text>`; };
+      const nx = (294 - SX - 16) / d.m.length;
+      return say(th, '水の入ったガラスの笛と、楽譜。せんの抜けた笛は、3本だけ。') + wrap('strings12', `<svg class="cs-svg fl_c12" viewBox="0 0 294 178" width="294" height="178" role="img" aria-label="水の入ったガラスの管"><path d="M0 26H294" stroke="#8a6138" stroke-width="9"/>${d.p.map(tube).join('')}</svg><svg class="cs-svg sc_c12" viewBox="0 0 294 ${SH + 20}" width="294" height="${SH + 20}" role="img" aria-label="楽譜"><rect x="1" y="1" width="${SX - 14}" height="${SH + 18}" rx="5" fill="#f6ead0" stroke="#b99b66"/><rect x="${SX - 6}" y="1" width="${294 - SX + 5}" height="${SH + 18}" rx="5" fill="#fffdf6" stroke="#b99b66"/>${st(7, SX - 28)}${st(SX + 2, 294 - SX - 10)}<g class="nt">${d.op.map((i, k) => `<circle cx="${22 + k * 21}" cy="${y(rk(i))}" r="10" fill="#c4312a"/><text x="${22 + k * 21}" y="${y(rk(i)) + 5.5}" text-anchor="middle" class="w">${h.esc(d.p[i].c)}</text>`).join('')}</g>${d.m.map((r, i) => `<circle cx="${f1(SX + 8 + nx * (i + 0.5))}" cy="${y(r)}" r="7.5" fill="#22262e"/>`).join('')}<text x="${(SX - 12) / 2}" y="${SH + 14}" text-anchor="middle" class="t">鳴った音</text><text x="${SX + (294 - SX) / 2}" y="${SH + 14}" text-anchor="middle" class="t">楽譜（上ほど高い音）</text></svg>`, `<button type="button" class="cs-btn" data-toy="cs_hand" data-tones="${d.op.map(i => n - 1 - rk(i)).join()}">👆 指で</button>`);
+    } });
+  ON.strings12 = b => b.classList.add('on');
+
+  addAny(`stars12|船の丸窓|船の丸窓|船の丸窓と、星座の札。窓のガラスに、紙の星を貼った子がいるという。|船の丸窓がある。星空のむこうで、海がまっすぐに光っている。|5
+strata12|砂の箱|砂の箱|砂の箱。砂を足しては平らにならし、札を1枚ずつ、のせていったという。|ガラスの箱に、色のちがう砂が重なっている。そばに、赤い積み木が3つ。|4
+compass12|おかしな羅針盤|おかしな羅針盤|砂に書いた字と、おかしな羅針盤。|砂を入れた箱に、羅針盤がのっている。針が、落ちつきなく震えた。|3
+rail12|つり革の写真|線路の図とつり革の写真|線路の図と、車内のつり革の写真。列車は、駅を出るたびに、右か左へ曲がったという。|線路の図と、車内の写真がある。写した人は、ずいぶんよろけたらしい。|4
+mirror12|いびつなつぼ|いびつなつぼの切り絵|いびつなつぼの切り絵と、手鏡がひとつ。|つぼの切り絵が6枚、並んでいる。こんなに曲がったつぼは、だれも焼かないだろう。|3
+strings12|ガラスの笛|ガラスの笛|水の入ったガラスの笛と、楽譜。せんの抜けた笛は、3本だけ。|ガラスの管が、口をそろえてつるしてある。すき間風で、かすかに鳴った。|5`);
 }
 
 { // ==== 担当D ====
