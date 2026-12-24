@@ -62575,7 +62575,7 @@ ${d.trips.map((tr, i) => `<button type="button" class="el-go" data-toy="elev_go"
       return null;
     },
     solve: (d) => uniq2(priceSols(d, 50).map((v) => d.bag.map((i) => (d.tags.find((t) => t[0] === v[i]) || [])[1]).join(""))),
-    hints: (d, ans, th) => [th.hint1 || slip(th) + "の合計から、1つの値段を割り出す。値段は、値札の中のどれか。ちがう品は、ちがう値段。", "同じ品が2つ並ぶ行や、合計のいちばん小さい（大きい）行から考える。", head(ans)],
+    hints: (d, ans, th) => [th.hint1 || slip(th) + "の合計から、1つの値段を割り出す。値段は、値札の中のどれか。ちがう品は、ちがう値段。", d.rec.some((r2) => r2.it.length > 1 && new Set(r2.it).size === 1) ? "同じ品だけが並ぶ行は、合計を個数で分けると、1つの値段が分かる。" : d.rec.some((r2) => new Set(r2.it).size < r2.it.length) ? "同じ品が2つ入っている行から考える。残りの1つの値段を、値札から当てはめる。" : "2つの行をくらべる。同じ品を消すと、残った品の値段の差が分かる。", head(ans)],
     view(d, h, th) {
       return say(th.ask || "かごの品を、値札の字で読む。") + `<div class="cs-recs">${d.rec.map((r2) => `<div class="cs-rec">${r2.it.map((i) => `<span>${d.ics[i]}</span>`).join("<i>＋</i>")}<b>${r2.sum}${th.unit || "枚"}</b></div>`).join("")}</div>
       <p class="cs-lab">${th.tag || "値札"}</p><div class="cs-tags">${d.tags.map((t) => `<span><b>${h.esc(t[1])}</b><small>${t[0]}${th.unit || "枚"}</small></span>`).join("")}</div>
@@ -65838,7 +65838,7 @@ magazines|frames|雑誌の切り抜き|雑誌の切り抜き|切り抜きが並�
     },
     solve: (d) => pairs(4).filter(([i, j]) => joined(d, i, j)).map(([i]) => d.up[i].join("")),
     hints: (d, ans) => ["どの行も、字の上半分と下半分が食いちがっている。紙には、折り目が4本ある。", "折り目を2本えらんで折ると、あいだが隠れて、上と下がくっつく。ぜんぶの字がきれいにつながる折り方は、1つだけ。", head(ans)],
-    view: (d, h, th) => say6(th, "折り目のついた手紙。字が、食いちがっている。") + `<div class="cs-fold">${[0, 1, 2, 3].map((l) => `<div class="hf up" data-l="${l}">${d.up[l].map((c2) => `<i data-c="${h.esc(c2)}"></i>`).join("")}</div><button type="button" class="cr" data-toy="cs_fold" data-l="${l}" aria-pressed="false" aria-label="${l + 1}本目の折り目"></button><div class="hf lo" data-l="${l}">${d.lo[l].map((c2) => `<i data-c="${h.esc(c2)}"></i>`).join("")}</div>`).join("")}</div>`
+    view: (d, h, th) => say6(th, "折り目のついた手紙。字が、食いちがっている。") + `<div class="cs-fold">${[0, 1, 2, 3].map((l) => `<div class="hf up" aria-hidden="true" data-l="${l}">${d.up[l].map((c2) => `<i data-c="${h.esc(c2)}"></i>`).join("")}</div><button type="button" class="cr" data-toy="cs_fold" data-l="${l}" aria-pressed="false" aria-label="${l + 1}本目の折り目"></button><div class="hf lo" aria-hidden="true" data-l="${l}">${d.lo[l].map((c2) => `<i data-c="${h.esc(c2)}"></i>`).join("")}</div>`).join("")}</div>`
   };
   TOYS.cs_fold = (el) => {
     const b = el.closest(".cs-fold"), on2 = [...b.querySelectorAll(".cr.on")];
@@ -71554,6 +71554,8 @@ magazines|frames|雑誌の切り抜き|雑誌の切り抜き|切り抜きが並�
       }
     }
     const inv = G3.puzzles.filter((q) => W10.items[q.id] && haveItem(S19, q.id));
+    const setAt = (q) => inv.findIndex((x) => W10.items[x.id].name === W10.items[q.id].name), numAt = (q) => W10.items[q.id].set ? keyNo(S19, W10.items[q.id], q.id) : 0;
+    inv.splice(0, inv.length, ...inv.slice().sort((a, b) => setAt(a) - setAt(b) || numAt(a) - numAt(b)));
     const invH = `<section class="inv"><header><h3>どうぐ</h3></header>${inv.length ? `<div class="items">${inv.map((q) => {
       const it = W10.items[q.id];
       const spent = Object.values(S19.used || {}).some((u2) => u2.includes(q.id));
@@ -73551,6 +73553,7 @@ ${hints.length ? hints.map((h) => `・「${h.title}」について：${h.text.jo
       }
       S19.submitted = A3.G.case ? plain(normalize(inp.value)) : normalize(inp.value);
       S19.result = r2 === "FALSE_END" ? "bad" : "true";
+      A3.carveBig = false;
       S19.end = Date.now();
       if (r2 === "FALSE_END" && A3.G.case) S19.falses = [...new Set((S19.falses || []).concat(S19.submitted))];
       if (S19.result === "bad") S19.fails++;

@@ -1596,7 +1596,7 @@ html,body{height:auto!important;overflow:auto!important;background:#2a3346!impor
       return null;
     },
     solve: (d) => uniq(priceSols(d, 50).map((v) => d.bag.map((i) => (d.tags.find((t) => t[0] === v[i]) || [])[1]).join(""))),
-    hints: (d, ans, th) => [th.hint1 || slip(th) + "の合計から、1つの値段を割り出す。値段は、値札の中のどれか。ちがう品は、ちがう値段。", "同じ品が2つ並ぶ行や、合計のいちばん小さい（大きい）行から考える。", head(ans)],
+    hints: (d, ans, th) => [th.hint1 || slip(th) + "の合計から、1つの値段を割り出す。値段は、値札の中のどれか。ちがう品は、ちがう値段。", d.rec.some((r2) => r2.it.length > 1 && new Set(r2.it).size === 1) ? "同じ品だけが並ぶ行は、合計を個数で分けると、1つの値段が分かる。" : d.rec.some((r2) => new Set(r2.it).size < r2.it.length) ? "同じ品が2つ入っている行から考える。残りの1つの値段を、値札から当てはめる。" : "2つの行をくらべる。同じ品を消すと、残った品の値段の差が分かる。", head(ans)],
     view(d, h, th) {
       return say(th.ask || "かごの品を、値札の字で読む。") + `<div class="cs-recs">${d.rec.map((r) => `<div class="cs-rec">${r.it.map((i) => `<span>${d.ics[i]}</span>`).join("<i>＋</i>")}<b>${r.sum}${th.unit || "枚"}</b></div>`).join("")}</div>
       <p class="cs-lab">${th.tag || "値札"}</p><div class="cs-tags">${d.tags.map((t) => `<span><b>${h.esc(t[1])}</b><small>${t[0]}${th.unit || "枚"}</small></span>`).join("")}</div>
