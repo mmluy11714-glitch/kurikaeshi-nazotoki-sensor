@@ -72201,7 +72201,7 @@ ${hints.length ? hints.map((h) => `・「${h.title}」について：${h.text.jo
   };
   var envKey = (e2) => (e2 && e2.device || "") + (e2 && e2.earphone ? "+ear" : "") + (e2 && e2.sense ? "+" + senseOf(e2.sense) : "");
   var ENV_NAME = (e2) => `${e2.device === "phone" ? "スマホ" : e2.device === "pc" ? "PC" : "指定なし"}${e2.earphone ? "・イヤホンあり" : ""}${senseOf(e2.sense) ? "・" + SENSE.filter((x) => senseOf(e2.sense).includes(x[0])).map((x) => x[2]).join("・") : ""}`;
-  var SENSE = [["i", "cam", "内カメラ"], ["o", "color", "外カメラ"], ["t", "tilt", "傾き"], ["s", "shake", "振る"], ["m", "mic", "マイク"], ["c", "turn", "向き"]];
+  var SENSE = [["i", "cam", "内カメラ"], ["o", "color", "外カメラ"], ["m", "mic", "マイク"], ["s", "shake", "振る"], ["t", "tilt", "傾き"], ["c", "turn", "向き"]];
   var PLI = {
     cam: "M7.500 2h9a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 4.800h2M12 8.500a4.200 4.200 0 1 0 .1 0M10.500 11.800v.3M13.500 11.800v.3M10.300 14.200q1.700 1.500 3.400 0",
     tilt: "M9.500 4.500l8 2.200a1.500 1.500 0 0 1 1 1.900l-2.700 9.500a1.500 1.500 0 0 1-1.900 1l-8-2.200a1.500 1.500 0 0 1-1-1.900l2.700-9.500a1.500 1.500 0 0 1 1.900-1zM21 13a9 9 0 0 1-2.500 6",
