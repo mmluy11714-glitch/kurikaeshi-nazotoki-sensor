@@ -1,0 +1,21 @@
+// 追加候補の型（担当a）。1型1ファイル（extra_a_*.js）で作り、ここに足す
+import tebata from './extra_a_tebata.js';
+import binary from './extra_a_binary.js';
+import roman from './extra_a_roman.js';
+import colorband from './extra_a_colorband.js';
+import vigenere from './extra_a_vigenere.js';
+import rail from './extra_a_rail.js';
+import pairsub from './extra_a_pairsub.js';
+import pickline from './extra_a_pickline.js';
+import strlen from './extra_a_strlen.js';
+import onmei from './extra_a_onmei.js';
+import element from './extra_a_element.js';
+import nanban from './extra_a_nanban.js';
+import knight from './extra_a_knight.js';
+import starbattle from './extra_a_starbattle.js';
+import slither from './extra_a_slither.js';
+import hashi from './extra_a_hashi.js';
+import kakuro from './extra_a_kakuro.js';
+import akari from './extra_a_akari.js';
+import shikaku from './extra_a_shikaku.js';
+export default [tebata, binary, roman, colorband, vigenere, rail, pairsub, pickline, strlen, onmei, element, nanban, knight, starbattle, slither, hashi, kakuro, akari, shikaku];

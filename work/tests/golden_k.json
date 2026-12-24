@@ -1,0 +1,53 @@
+{
+ "GOLD-SOLO": [
+  "p01:mojishu:ちかしつ",
+  "p02:nonogram:せんとう",
+  "p03:lights:たいよう",
+  "p04:kiri:ふみきり",
+  "p05:push:すいはんき",
+  "m1:extract:たいふう",
+  "m2:convert:ちかてつ",
+  "b1:big:かたかな",
+  "T:かたかな",
+  "B:かたかな",
+  "H:null"
+ ],
+ "GOLD-COOP": [
+  "p01:circuit:おとうと",
+  "p02:anagram:てんすう",
+  "p03:hidden:そらまめ",
+  "p04:lights:ちかしつ",
+  "p05:ketsugou:せんたくき",
+  "m1:extract:そうめん",
+  "m2:extract:くつした",
+  "b1:big:くうこう",
+  "T:くうこう",
+  "B:くうこう",
+  "H:null"
+ ],
+ "GOLD-HARD": [
+  "p01:ship:さんかく",
+  "p02:memo_taiou:くつした",
+  "p03:rail:まないた",
+  "p04:katamuku:うんてんし",
+  "p05:nonogram:うみねこ",
+  "m1:fishbone:かなしみ",
+  "m2:extract:こうさてん",
+  "b1:big:たこやき",
+  "T:おもり",
+  "B:たこやき",
+  "H:HE"
+ ],
+ "GOLD-EASY": [
+  "p01:hanbun:やね",
+  "p02:homophone:えき",
+  "p03:kakusu:おとな",
+  "p04:e_sc_aiu:いも",
+  "p05:ehon:まち",
+  "m1:fishbone:おもち",
+  "b1:big:やおや",
+  "T:やおや",
+  "B:やおや",
+  "H:null"
+ ]
+}

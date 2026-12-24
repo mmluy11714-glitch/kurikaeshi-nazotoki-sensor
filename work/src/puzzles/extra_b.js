@@ -1,0 +1,20 @@
+// 追加候補の型（担当b）。1型1ファイル（extra_b_*.js）で作り、ここに足す
+import tile from './extra_b_tile.js';
+import ship from './extra_b_ship.js';
+import sky from './extra_b_sky.js';
+import mine from './extra_b_mine.js';
+import wall from './extra_b_wall.js';
+import abc from './extra_b_abc.js';
+import snake from './extra_b_snake.js';
+import mirror from './extra_b_mirror.js';
+import pipe from './extra_b_pipe.js';
+import gear from './extra_b_gear.js';
+import dirlock from './extra_b_dirlock.js';
+import scatter from './extra_b_scatter.js';
+import move from './extra_b_move.js';
+import tool from './extra_b_tool.js';
+import stack from './extra_b_stack.js';
+import hanoi from './extra_b_hanoi.js';
+import push from './extra_b_push.js';
+import hidden from './extra_b_hidden.js';
+export default [tile, ship, sky, mine, wall, abc, snake, mirror, pipe, gear, dirlock, scatter, move, tool, stack, hanoi, push, hidden];

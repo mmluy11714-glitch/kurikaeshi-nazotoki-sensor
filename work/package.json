@@ -1,0 +1,1 @@
+{ "name": "nazotoki-game", "private": true, "type": "module", "description": "くりかえしの謎解き帖（試作03）。ビルド不要。tests と tools は Node で動かす。" }

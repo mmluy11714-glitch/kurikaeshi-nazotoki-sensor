@@ -1,0 +1,53 @@
+{
+ "GOLD-SOLO": [
+  "p01:e_sc_kind:はんかち",
+  "p02:happa:すいえい",
+  "p03:kageblock:りもこん",
+  "p04:souchi:かすてら",
+  "p05:lights:すいとう",
+  "m1:extract:こすもす",
+  "m2:convert:とんかち",
+  "b1:big:おとうと",
+  "T:おとうと",
+  "B:おとうと",
+  "H:null"
+ ],
+ "GOLD-COOP": [
+  "p01:tezukuri:いもうと",
+  "p02:ekesu:あいろん",
+  "p03:doji:こうえん",
+  "p04:hitblow:くつした",
+  "p05:katamuku:ゆうやけ",
+  "m1:extract:しいたけ",
+  "m2:extract:えあこん",
+  "b1:big:おとうと",
+  "T:おとうと",
+  "B:おとうと",
+  "H:null"
+ ],
+ "GOLD-HARD": [
+  "p01:pipeline:とんねる",
+  "p02:memo_taiou:こうはい",
+  "p03:souchi:あいろん",
+  "p04:pipe:かすてら",
+  "p05:wall:せんたく",
+  "m1:fishbone:ところてん",
+  "m2:extract:ねくたい",
+  "b1:big:かんてん",
+  "T:れきし",
+  "B:かんてん",
+  "H:HE"
+ ],
+ "GOLD-EASY": [
+  "p01:ehon:おもて",
+  "p02:e_unchecked:うら",
+  "p03:e_sc_kind:みかん",
+  "p04:simon:すもう",
+  "p05:maze:うちわ",
+  "m1:fishbone:おもち",
+  "b1:big:きおく",
+  "T:きおく",
+  "B:きおく",
+  "H:null"
+ ]
+}

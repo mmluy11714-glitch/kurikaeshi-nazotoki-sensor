@@ -1,0 +1,7166 @@
+{
+ "_credit": "This file includes material from the JMdict dictionary files in accordance with the licence provisions of the Electronic Dictionaries Research Group (EDRDG). JMdict is licensed under CC BY-SA 4.0. See https://www.edrdg.org/edrdg/licence.html ／ この辞書ファイルは EDRDG の JMdict を CC BY-SA 4.0 のもとで使っている。",
+ "_meta": {
+  "source": "JMdict via jmdict-simplified 3.6.2 (new entries from common entries; existence checked against the full file)",
+  "dictDate": "2026-12-15",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Electronic Dictionaries Research Group (EDRDG)"
+ },
+ "items": [
+  {
+   "yomi": "りんご",
+   "kanji": "林檎",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "いちご",
+   "kanji": "苺",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "みかん",
+   "kanji": "蜜柑",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ばなな",
+   "kanji": "バナナ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "めろん",
+   "kanji": "メロン",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぶどう",
+   "kanji": "葡萄",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "もも",
+   "kanji": "桃",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "なし",
+   "kanji": "梨",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "かき",
+   "kanji": "柿",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "くり",
+   "kanji": "栗",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "すいか",
+   "kanji": "西瓜",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "れもん",
+   "kanji": "レモン",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぱいん",
+   "kanji": "パイン",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "きうい",
+   "kanji": "キウイ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "さくらんぼ",
+   "kanji": "桜桃",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "まんごー",
+   "kanji": "マンゴー",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぱぱいや",
+   "kanji": "パパイヤ",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "あぼかど",
+   "kanji": "アボカド",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぶるーべりー",
+   "kanji": "ブルーベリー",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "びわ",
+   "kanji": "枇杷",
+   "len": 2,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "うめ",
+   "kanji": "梅",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "あんず",
+   "kanji": "杏",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "いちじく",
+   "kanji": "無花果",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ざくろ",
+   "kanji": "柘榴",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ゆず",
+   "kanji": "柚子",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "すだち",
+   "kanji": "酢橘",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "かぼす",
+   "kanji": "臭橙",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "らいむ",
+   "kanji": "ライム",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ここなっつ",
+   "kanji": "ココナッツ",
+   "len": 5,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "とまと",
+   "kanji": "トマト",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "きゅうり",
+   "kanji": "胡瓜",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "なす",
+   "kanji": "茄子",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "にんじん",
+   "kanji": "人参",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "だいこん",
+   "kanji": "大根",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "きゃべつ",
+   "kanji": "キャベツ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "たまねぎ",
+   "kanji": "玉葱",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "じゃがいも",
+   "kanji": "馬鈴薯",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "nojmk": true
+  },
+  {
+   "yomi": "さつまいも",
+   "kanji": "薩摩芋",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "さといも",
+   "kanji": "里芋",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ながいも",
+   "kanji": "長芋",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぴーまん",
+   "kanji": "ピーマン",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "れんこん",
+   "kanji": "蓮根",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ごぼう",
+   "kanji": "牛蒡",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かぼちゃ",
+   "kanji": "南瓜",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "はくさい",
+   "kanji": "白菜",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ほうれんそう",
+   "kanji": "ほうれん草",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "もやし",
+   "kanji": "もやし",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ねぎ",
+   "kanji": "葱",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "にら",
+   "kanji": "韮",
+   "len": 2,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "れたす",
+   "kanji": "レタス",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "せろり",
+   "kanji": "セロリ",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぶろっこりー",
+   "kanji": "ブロッコリー",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かりふらわー",
+   "kanji": "カリフラワー",
+   "len": 6,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あすぱらがす",
+   "kanji": "アスパラガス",
+   "len": 6,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "とうもろこし",
+   "kanji": "玉蜀黍",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "えだまめ",
+   "kanji": "枝豆",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "そらまめ",
+   "kanji": "空豆",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "おくら",
+   "kanji": "オクラ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "かぶ",
+   "kanji": "蕪",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "しょうが",
+   "kanji": "生姜",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "にんにく",
+   "kanji": "大蒜",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "みょうが",
+   "kanji": "茗荷",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "しそ",
+   "kanji": "紫蘇",
+   "len": 2,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "たけのこ",
+   "kanji": "筍",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "しいたけ",
+   "kanji": "椎茸",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "まいたけ",
+   "kanji": "舞茸",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "えのき",
+   "kanji": "榎茸",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "nojmk": true,
+   "uncommon": true
+  },
+  {
+   "yomi": "なめこ",
+   "kanji": "滑子",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "まつたけ",
+   "kanji": "松茸",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "きのこ",
+   "kanji": "茸",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぱん",
+   "kanji": "パン",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ごはん",
+   "kanji": "ご飯",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "うどん",
+   "kanji": "うどん",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "そば",
+   "kanji": "蕎麦",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "らーめん",
+   "kanji": "ラーメン",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "そうめん",
+   "kanji": "素麺",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "すし",
+   "kanji": "寿司",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "かれー",
+   "kanji": "カレー",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぴざ",
+   "kanji": "ピザ",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぱすた",
+   "kanji": "パスタ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "さしみ",
+   "kanji": "刺身",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "てんぷら",
+   "kanji": "天麩羅",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "おにぎり",
+   "kanji": "おにぎり",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "みそしる",
+   "kanji": "味噌汁",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "とうふ",
+   "kanji": "豆腐",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "なっとう",
+   "kanji": "納豆",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "たまご",
+   "kanji": "卵",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ちーず",
+   "kanji": "チーズ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ばたー",
+   "kanji": "バター",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "よーぐると",
+   "kanji": "ヨーグルト",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "さらだ",
+   "kanji": "サラダ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "すーぷ",
+   "kanji": "スープ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "しちゅー",
+   "kanji": "シチュー",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぐらたん",
+   "kanji": "グラタン",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "はんばーぐ",
+   "kanji": "ハンバーグ",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "おむらいす",
+   "kanji": "オムライス",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ちゃーはん",
+   "kanji": "炒飯",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぎょうざ",
+   "kanji": "餃子",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "しゅうまい",
+   "kanji": "焼売",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "やきそば",
+   "kanji": "焼きそば",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "おこのみやき",
+   "kanji": "お好み焼き",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "たこやき",
+   "kanji": "たこ焼き",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "おでん",
+   "kanji": "おでん",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "すきやき",
+   "kanji": "すき焼き",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "とんかつ",
+   "kanji": "豚カツ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "からあげ",
+   "kanji": "唐揚げ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "やきとり",
+   "kanji": "焼き鳥",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "さんどいっち",
+   "kanji": "サンドイッチ",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "とーすと",
+   "kanji": "トースト",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "のりまき",
+   "kanji": "海苔巻き",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ちゃわんむし",
+   "kanji": "茶碗蒸し",
+   "len": 6,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "つけもの",
+   "kanji": "漬物",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "うめぼし",
+   "kanji": "梅干し",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "たくあん",
+   "kanji": "沢庵",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "きむち",
+   "kanji": "キムチ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ひややっこ",
+   "kanji": "冷奴",
+   "len": 5,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "にくじゃが",
+   "kanji": "肉じゃが",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ころっけ",
+   "kanji": "コロッケ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "えびふらい",
+   "kanji": "エビフライ",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぱえりあ",
+   "kanji": "パエリア",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぴらふ",
+   "kanji": "ピラフ",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "けーき",
+   "kanji": "ケーキ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぷりん",
+   "kanji": "プリン",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "あいす",
+   "kanji": "アイス",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ちょこ",
+   "kanji": "チョコ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "くっきー",
+   "kanji": "クッキー",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "びすけっと",
+   "kanji": "ビスケット",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "どーなつ",
+   "kanji": "ドーナツ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぜりー",
+   "kanji": "ゼリー",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぐみ",
+   "kanji": "グミ",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あめ",
+   "kanji": "飴",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "きゃらめる",
+   "kanji": "キャラメル",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "せんべい",
+   "kanji": "煎餅",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "だんご",
+   "kanji": "団子",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "もち",
+   "kanji": "餅",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "たいやき",
+   "kanji": "鯛焼き",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "どらやき",
+   "kanji": "どら焼き",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ようかん",
+   "kanji": "羊羹",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "まんじゅう",
+   "kanji": "饅頭",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かすてら",
+   "kanji": "カステラ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "くれーぷ",
+   "kanji": "クレープ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぱふぇ",
+   "kanji": "パフェ",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "まかろん",
+   "kanji": "マカロン",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "わっふる",
+   "kanji": "ワッフル",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぽっぷこーん",
+   "kanji": "ポップコーン",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "みず",
+   "kanji": "水",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "おちゃ",
+   "kanji": "お茶",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "こうちゃ",
+   "kanji": "紅茶",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "こーひー",
+   "kanji": "コーヒー",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ぎゅうにゅう",
+   "kanji": "牛乳",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "じゅーす",
+   "kanji": "ジュース",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ここあ",
+   "kanji": "ココア",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "さいだー",
+   "kanji": "サイダー",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "れもねーど",
+   "kanji": "レモネード",
+   "len": 5,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "しお",
+   "kanji": "塩",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "さとう",
+   "kanji": "砂糖",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "しょうゆ",
+   "kanji": "醤油",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "みそ",
+   "kanji": "味噌",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "す",
+   "kanji": "酢",
+   "len": 1,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "そーす",
+   "kanji": "ソース",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "まよねーず",
+   "kanji": "マヨネーズ",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "けちゃっぷ",
+   "kanji": "ケチャップ",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "こしょう",
+   "kanji": "胡椒",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "わさび",
+   "kanji": "山葵",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "からし",
+   "kanji": "辛子",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "はちみつ",
+   "kanji": "蜂蜜",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "じゃむ",
+   "kanji": "ジャム",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "あぶら",
+   "kanji": "油",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "こむぎこ",
+   "kanji": "小麦粉",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "いぬ",
+   "kanji": "犬",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ねこ",
+   "kanji": "猫",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "うさぎ",
+   "kanji": "兎",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "かめ",
+   "kanji": "亀",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "うま",
+   "kanji": "馬",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "うし",
+   "kanji": "牛",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ぶた",
+   "kanji": "豚",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ひつじ",
+   "kanji": "羊",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "やぎ",
+   "kanji": "山羊",
+   "len": 2,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "さる",
+   "kanji": "猿",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "くま",
+   "kanji": "熊",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "きつね",
+   "kanji": "狐",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "たぬき",
+   "kanji": "狸",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "りす",
+   "kanji": "栗鼠",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "しか",
+   "kanji": "鹿",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "いのしし",
+   "kanji": "猪",
+   "len": 4,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ねずみ",
+   "kanji": "鼠",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "らいおん",
+   "kanji": "ライオン",
+   "len": 4,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "とら",
+   "kanji": "虎",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ぞう",
+   "kanji": "象",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "きりん",
+   "kanji": "麒麟",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ぱんだ",
+   "kanji": "パンダ",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "こあら",
+   "kanji": "コアラ",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "かば",
+   "kanji": "河馬",
+   "len": 2,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "さい",
+   "kanji": "犀",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ごりら",
+   "kanji": "ゴリラ",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "しまうま",
+   "kanji": "縞馬",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "おおかみ",
+   "kanji": "狼",
+   "len": 4,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ひょう",
+   "kanji": "豹",
+   "len": 3,
+   "level": 2,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ちーたー",
+   "kanji": "チーター",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かんがるー",
+   "kanji": "カンガルー",
+   "len": 5,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "らくだ",
+   "kanji": "駱駝",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ろば",
+   "kanji": "驢馬",
+   "len": 2,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "はりねずみ",
+   "kanji": "針鼠",
+   "len": 5,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "はむすたー",
+   "kanji": "ハムスター",
+   "len": 5,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "もぐら",
+   "kanji": "土竜",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "こうもり",
+   "kanji": "蝙蝠",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かわうそ",
+   "kanji": "獺",
+   "len": 4,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "らっこ",
+   "kanji": "海獺",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あらいぐま",
+   "kanji": "洗熊",
+   "len": 5,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "なまけもの",
+   "kanji": "樹懶",
+   "len": 5,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ありくい",
+   "kanji": "蟻食い",
+   "len": 4,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かえる",
+   "kanji": "蛙",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "へび",
+   "kanji": "蛇",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "とかげ",
+   "kanji": "蜥蜴",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "わに",
+   "kanji": "鰐",
+   "len": 2,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "いもり",
+   "kanji": "井守",
+   "len": 3,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "やもり",
+   "kanji": "家守",
+   "len": 3,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かめれおん",
+   "kanji": "カメレオン",
+   "len": 5,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "くじら",
+   "kanji": "鯨",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "いるか",
+   "kanji": "海豚",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "さめ",
+   "kanji": "鮫",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "たこ",
+   "kanji": "蛸",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "いか",
+   "kanji": "烏賊",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "かに",
+   "kanji": "蟹",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "えび",
+   "kanji": "海老",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "あざらし",
+   "kanji": "海豹",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "せいうち",
+   "kanji": "海象",
+   "len": 4,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あしか",
+   "kanji": "海驢",
+   "len": 3,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぺんぎん",
+   "kanji": "ペンギン",
+   "len": 4,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "くらげ",
+   "kanji": "海月",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ひとで",
+   "kanji": "海星",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "うに",
+   "kanji": "海胆",
+   "len": 2,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かい",
+   "kanji": "貝",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "さかな",
+   "kanji": "魚",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "まぐろ",
+   "kanji": "鮪",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "さけ",
+   "kanji": "鮭",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "たい",
+   "kanji": "鯛",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "さんま",
+   "kanji": "秋刀魚",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "いわし",
+   "kanji": "鰯",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "あじ",
+   "kanji": "鯵",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "さば",
+   "kanji": "鯖",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "うなぎ",
+   "kanji": "鰻",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "あなご",
+   "kanji": "穴子",
+   "len": 3,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ふぐ",
+   "kanji": "河豚",
+   "len": 2,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かつお",
+   "kanji": "鰹",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "こい",
+   "kanji": "鯉",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "きんぎょ",
+   "kanji": "金魚",
+   "len": 4,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "めだか",
+   "kanji": "目高",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "なまず",
+   "kanji": "鯰",
+   "len": 3,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "からす",
+   "kanji": "烏",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "すずめ",
+   "kanji": "雀",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "はと",
+   "kanji": "鳩",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "つばめ",
+   "kanji": "燕",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "わし",
+   "kanji": "鷲",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "たか",
+   "kanji": "鷹",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ふくろう",
+   "kanji": "梟",
+   "len": 4,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "だちょう",
+   "kanji": "駝鳥",
+   "len": 4,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あひる",
+   "kanji": "家鴨",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "にわとり",
+   "kanji": "鶏",
+   "len": 4,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ひよこ",
+   "kanji": "雛",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "つる",
+   "kanji": "鶴",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "かも",
+   "kanji": "鴨",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "はくちょう",
+   "kanji": "白鳥",
+   "len": 5,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ぺりかん",
+   "kanji": "ペリカン",
+   "len": 4,
+   "level": 2,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ふらみんご",
+   "kanji": "フラミンゴ",
+   "len": 5,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "くじゃく",
+   "kanji": "孔雀",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "いんこ",
+   "kanji": "鸚哥",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "おうむ",
+   "kanji": "鸚鵡",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "きつつき",
+   "kanji": "啄木鳥",
+   "len": 4,
+   "level": 2,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "めじろ",
+   "kanji": "目白",
+   "len": 3,
+   "level": 2,
+   "genre": "動物"
+  },
+  {
+   "yomi": "うぐいす",
+   "kanji": "鶯",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "とんぼ",
+   "kanji": "蜻蛉",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ちょう",
+   "kanji": "蝶",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "はち",
+   "kanji": "蜂",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "あり",
+   "kanji": "蟻",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "せみ",
+   "kanji": "蝉",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "か",
+   "kanji": "蚊",
+   "len": 1,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "はえ",
+   "kanji": "蝿",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "ばった",
+   "kanji": "飛蝗",
+   "len": 3,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "こおろぎ",
+   "kanji": "蟋蟀",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かまきり",
+   "kanji": "蟷螂",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かぶとむし",
+   "kanji": "兜虫",
+   "len": 5,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "くわがた",
+   "kanji": "鍬形",
+   "len": 4,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "てんとうむし",
+   "kanji": "天道虫",
+   "len": 6,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ほたる",
+   "kanji": "蛍",
+   "len": 3,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "くも",
+   "kanji": "蜘蛛",
+   "len": 2,
+   "level": 1,
+   "genre": "動物"
+  },
+  {
+   "yomi": "かたつむり",
+   "kanji": "蝸牛",
+   "len": 5,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "だんごむし",
+   "kanji": "団子虫",
+   "len": 5,
+   "level": 1,
+   "genre": "動物",
+   "uncommon": true
+  },
+  {
+   "yomi": "さくら",
+   "kanji": "桜",
+   "len": 3,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "ひまわり",
+   "kanji": "向日葵",
+   "len": 4,
+   "level": 1,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あさがお",
+   "kanji": "朝顔",
+   "len": 4,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "ちゅーりっぷ",
+   "kanji": "チューリップ",
+   "len": 6,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "ばら",
+   "kanji": "薔薇",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "ゆり",
+   "kanji": "百合",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "きく",
+   "kanji": "菊",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "すずらん",
+   "kanji": "鈴蘭",
+   "len": 4,
+   "level": 2,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "たんぽぽ",
+   "kanji": "蒲公英",
+   "len": 4,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "あじさい",
+   "kanji": "紫陽花",
+   "len": 4,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "こすもす",
+   "kanji": "コスモス",
+   "len": 4,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "ふじ",
+   "kanji": "藤",
+   "len": 2,
+   "level": 2,
+   "genre": "植物"
+  },
+  {
+   "yomi": "つばき",
+   "kanji": "椿",
+   "len": 3,
+   "level": 2,
+   "genre": "植物"
+  },
+  {
+   "yomi": "すいせん",
+   "kanji": "水仙",
+   "len": 4,
+   "level": 2,
+   "genre": "植物"
+  },
+  {
+   "yomi": "もみじ",
+   "kanji": "紅葉",
+   "len": 3,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "まつ",
+   "kanji": "松",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "たけ",
+   "kanji": "竹",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "すぎ",
+   "kanji": "杉",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "ひのき",
+   "kanji": "檜",
+   "len": 3,
+   "level": 2,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "いちょう",
+   "kanji": "銀杏",
+   "len": 4,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "やなぎ",
+   "kanji": "柳",
+   "len": 3,
+   "level": 2,
+   "genre": "植物"
+  },
+  {
+   "yomi": "どんぐり",
+   "kanji": "団栗",
+   "len": 4,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "まつぼっくり",
+   "kanji": "松ぼっくり",
+   "len": 6,
+   "level": 1,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "つくし",
+   "kanji": "土筆",
+   "len": 3,
+   "level": 1,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "よもぎ",
+   "kanji": "蓬",
+   "len": 3,
+   "level": 2,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "すすき",
+   "kanji": "芒",
+   "len": 3,
+   "level": 2,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "くさ",
+   "kanji": "草",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "はな",
+   "kanji": "花",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "はっぱ",
+   "kanji": "葉っぱ",
+   "len": 3,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "ねっこ",
+   "kanji": "根っこ",
+   "len": 3,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "たね",
+   "kanji": "種",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "えだ",
+   "kanji": "枝",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "みき",
+   "kanji": "幹",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "こけ",
+   "kanji": "苔",
+   "len": 2,
+   "level": 1,
+   "genre": "植物"
+  },
+  {
+   "yomi": "さぼてん",
+   "kanji": "サボテン",
+   "len": 4,
+   "level": 1,
+   "genre": "植物",
+   "uncommon": true
+  },
+  {
+   "yomi": "そら",
+   "kanji": "空",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ゆき",
+   "kanji": "雪",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "かぜ",
+   "kanji": "風",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "かみなり",
+   "kanji": "雷",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "にじ",
+   "kanji": "虹",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "たいよう",
+   "kanji": "太陽",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "つき",
+   "kanji": "月",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ほし",
+   "kanji": "星",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "やま",
+   "kanji": "山",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "かわ",
+   "kanji": "川",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "うみ",
+   "kanji": "海",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "いけ",
+   "kanji": "池",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ぬま",
+   "kanji": "沼",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "たき",
+   "kanji": "滝",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "もり",
+   "kanji": "森",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "はやし",
+   "kanji": "林",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "のはら",
+   "kanji": "野原",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "さばく",
+   "kanji": "砂漠",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "しま",
+   "kanji": "島",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "いわ",
+   "kanji": "岩",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "いし",
+   "kanji": "石",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "すな",
+   "kanji": "砂",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "つち",
+   "kanji": "土",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "なみ",
+   "kanji": "波",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "きり",
+   "kanji": "霧",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "しも",
+   "kanji": "霜",
+   "len": 2,
+   "level": 2,
+   "genre": "自然"
+  },
+  {
+   "yomi": "あられ",
+   "kanji": "霰",
+   "len": 3,
+   "level": 2,
+   "genre": "自然",
+   "uncommon": true
+  },
+  {
+   "yomi": "たいふう",
+   "kanji": "台風",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "じしん",
+   "kanji": "地震",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "かざん",
+   "kanji": "火山",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "こおり",
+   "kanji": "氷",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ひ",
+   "kanji": "火",
+   "len": 1,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "けむり",
+   "kanji": "煙",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "みさき",
+   "kanji": "岬",
+   "len": 3,
+   "level": 2,
+   "genre": "自然"
+  },
+  {
+   "yomi": "たに",
+   "kanji": "谷",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "おか",
+   "kanji": "丘",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "そうげん",
+   "kanji": "草原",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "みずうみ",
+   "kanji": "湖",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "おんせん",
+   "kanji": "温泉",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "どうくつ",
+   "kanji": "洞窟",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "がけ",
+   "kanji": "崖",
+   "len": 2,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ちきゅう",
+   "kanji": "地球",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "うちゅう",
+   "kanji": "宇宙",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ぎんが",
+   "kanji": "銀河",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "かせい",
+   "kanji": "火星",
+   "len": 3,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "すいせい",
+   "kanji": "彗星",
+   "len": 4,
+   "level": 2,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ながれぼし",
+   "kanji": "流れ星",
+   "len": 5,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "おーろら",
+   "kanji": "オーロラ",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "ゆうやけ",
+   "kanji": "夕焼け",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "あさやけ",
+   "kanji": "朝焼け",
+   "len": 4,
+   "level": 1,
+   "genre": "自然",
+   "uncommon": true
+  },
+  {
+   "yomi": "いなずま",
+   "kanji": "稲妻",
+   "len": 4,
+   "level": 1,
+   "genre": "自然"
+  },
+  {
+   "yomi": "つらら",
+   "kanji": "氷柱",
+   "len": 3,
+   "level": 1,
+   "genre": "自然",
+   "uncommon": true
+  },
+  {
+   "yomi": "あたま",
+   "kanji": "頭",
+   "len": 3,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "かお",
+   "kanji": "顔",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "め",
+   "kanji": "目",
+   "len": 1,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "みみ",
+   "kanji": "耳",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "くち",
+   "kanji": "口",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "は",
+   "kanji": "歯",
+   "len": 1,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "した",
+   "kanji": "舌",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "くび",
+   "kanji": "首",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "かた",
+   "kanji": "肩",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "うで",
+   "kanji": "腕",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "て",
+   "kanji": "手",
+   "len": 1,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "ゆび",
+   "kanji": "指",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "つめ",
+   "kanji": "爪",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "むね",
+   "kanji": "胸",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "せなか",
+   "kanji": "背中",
+   "len": 3,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "おなか",
+   "kanji": "お腹",
+   "len": 3,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "こし",
+   "kanji": "腰",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "あし",
+   "kanji": "足",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "ひざ",
+   "kanji": "膝",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "かかと",
+   "kanji": "踵",
+   "len": 3,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "まゆげ",
+   "kanji": "眉毛",
+   "len": 3,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "まつげ",
+   "kanji": "睫毛",
+   "len": 3,
+   "level": 1,
+   "genre": "体",
+   "uncommon": true
+  },
+  {
+   "yomi": "ほほ",
+   "kanji": "頬",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "あご",
+   "kanji": "顎",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "のど",
+   "kanji": "喉",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "ひじ",
+   "kanji": "肘",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "てくび",
+   "kanji": "手首",
+   "len": 3,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "あしくび",
+   "kanji": "足首",
+   "len": 4,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "かみのけ",
+   "kanji": "髪の毛",
+   "len": 4,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "ひげ",
+   "kanji": "髭",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "ほね",
+   "kanji": "骨",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "ち",
+   "kanji": "血",
+   "len": 1,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "はだ",
+   "kanji": "肌",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "しんぞう",
+   "kanji": "心臓",
+   "len": 4,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "はい",
+   "kanji": "肺",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "のう",
+   "kanji": "脳",
+   "len": 2,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "くちびる",
+   "kanji": "唇",
+   "len": 4,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "まぶた",
+   "kanji": "瞼",
+   "len": 3,
+   "level": 2,
+   "genre": "体"
+  },
+  {
+   "yomi": "てのひら",
+   "kanji": "掌",
+   "len": 4,
+   "level": 1,
+   "genre": "体"
+  },
+  {
+   "yomi": "ふくらはぎ",
+   "kanji": "脹脛",
+   "len": 5,
+   "level": 2,
+   "genre": "体",
+   "uncommon": true
+  },
+  {
+   "yomi": "くるま",
+   "kanji": "車",
+   "len": 3,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "でんしゃ",
+   "kanji": "電車",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ばす",
+   "kanji": "バス",
+   "len": 2,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "たくしー",
+   "kanji": "タクシー",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "とらっく",
+   "kanji": "トラック",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ひこうき",
+   "kanji": "飛行機",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ふね",
+   "kanji": "船",
+   "len": 2,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ぼーと",
+   "kanji": "ボート",
+   "len": 3,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "よっと",
+   "kanji": "ヨット",
+   "len": 3,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "へりこぷたー",
+   "kanji": "ヘリコプター",
+   "len": 6,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "じてんしゃ",
+   "kanji": "自転車",
+   "len": 5,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ばいく",
+   "kanji": "バイク",
+   "len": 3,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "しんかんせん",
+   "kanji": "新幹線",
+   "len": 6,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ちかてつ",
+   "kanji": "地下鉄",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ろけっと",
+   "kanji": "ロケット",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ききゅう",
+   "kanji": "気球",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "そり",
+   "kanji": "橇",
+   "len": 2,
+   "level": 1,
+   "genre": "乗り物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ばしゃ",
+   "kanji": "馬車",
+   "len": 3,
+   "level": 2,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "おーとばい",
+   "kanji": "オートバイ",
+   "len": 5,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "きしゃ",
+   "kanji": "汽車",
+   "len": 3,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "えすかれーたー",
+   "kanji": "エスカレーター",
+   "len": 7,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "えれべーたー",
+   "kanji": "エレベーター",
+   "len": 6,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ふぇりー",
+   "kanji": "フェリー",
+   "len": 4,
+   "level": 2,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "とらくたー",
+   "kanji": "トラクター",
+   "len": 5,
+   "level": 2,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "きゅうきゅうしゃ",
+   "kanji": "救急車",
+   "len": 8,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "しょうぼうしゃ",
+   "kanji": "消防車",
+   "len": 7,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ぱとかー",
+   "kanji": "パトカー",
+   "len": 4,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "みきさーしゃ",
+   "kanji": "ミキサー車",
+   "len": 6,
+   "level": 2,
+   "genre": "乗り物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぶるどーざー",
+   "kanji": "ブルドーザー",
+   "len": 6,
+   "level": 2,
+   "genre": "乗り物",
+   "uncommon": true
+  },
+  {
+   "yomi": "いかだ",
+   "kanji": "筏",
+   "len": 3,
+   "level": 2,
+   "genre": "乗り物",
+   "uncommon": true
+  },
+  {
+   "yomi": "せんすいかん",
+   "kanji": "潜水艦",
+   "len": 6,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ろーぷうぇい",
+   "kanji": "ロープウェイ",
+   "len": 6,
+   "level": 2,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "ものれーる",
+   "kanji": "モノレール",
+   "len": 5,
+   "level": 1,
+   "genre": "乗り物"
+  },
+  {
+   "yomi": "いえ",
+   "kanji": "家",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "へや",
+   "kanji": "部屋",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "まど",
+   "kanji": "窓",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "どあ",
+   "kanji": "ドア",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "かべ",
+   "kanji": "壁",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ゆか",
+   "kanji": "床",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "やね",
+   "kanji": "屋根",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "かいだん",
+   "kanji": "階段",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "げんかん",
+   "kanji": "玄関",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "べらんだ",
+   "kanji": "ベランダ",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "にわ",
+   "kanji": "庭",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "つくえ",
+   "kanji": "机",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "いす",
+   "kanji": "椅子",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "べっど",
+   "kanji": "ベッド",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ふとん",
+   "kanji": "布団",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "まくら",
+   "kanji": "枕",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "もうふ",
+   "kanji": "毛布",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "そふぁ",
+   "kanji": "ソファ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "たな",
+   "kanji": "棚",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "たんす",
+   "kanji": "箪笥",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "かがみ",
+   "kanji": "鏡",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "かーてん",
+   "kanji": "カーテン",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "じゅうたん",
+   "kanji": "絨毯",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "こたつ",
+   "kanji": "炬燵",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "てれび",
+   "kanji": "テレビ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "れいぞうこ",
+   "kanji": "冷蔵庫",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "せんたくき",
+   "kanji": "洗濯機",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "そうじき",
+   "kanji": "掃除機",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "えあこん",
+   "kanji": "エアコン",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "せんぷうき",
+   "kanji": "扇風機",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "でんしれんじ",
+   "kanji": "電子レンジ",
+   "len": 6,
+   "level": 1,
+   "genre": "日用品",
+   "uncommon": true
+  },
+  {
+   "yomi": "とーすたー",
+   "kanji": "トースター",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "すいはんき",
+   "kanji": "炊飯器",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "どらいやー",
+   "kanji": "ドライヤー",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "あいろん",
+   "kanji": "アイロン",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "とけい",
+   "kanji": "時計",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "かぎ",
+   "kanji": "鍵",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "かさ",
+   "kanji": "傘",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "たおる",
+   "kanji": "タオル",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "せっけん",
+   "kanji": "石鹸",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "しゃんぷー",
+   "kanji": "シャンプー",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "はぶらし",
+   "kanji": "歯ブラシ",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "くし",
+   "kanji": "櫛",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "はさみ",
+   "kanji": "鋏",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ごみばこ",
+   "kanji": "ゴミ箱",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ばけつ",
+   "kanji": "バケツ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ほうき",
+   "kanji": "箒",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ぞうきん",
+   "kanji": "雑巾",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ろうそく",
+   "kanji": "蝋燭",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "でんきゅう",
+   "kanji": "電球",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "でんち",
+   "kanji": "電池",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "かめら",
+   "kanji": "カメラ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "すまほ",
+   "kanji": "スマホ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ぱそこん",
+   "kanji": "パソコン",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "らじお",
+   "kanji": "ラジオ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "りもこん",
+   "kanji": "リモコン",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "まっち",
+   "kanji": "マッチ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ほうちょう",
+   "kanji": "包丁",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "まないた",
+   "kanji": "俎板",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "なべ",
+   "kanji": "鍋",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ふらいぱん",
+   "kanji": "フライパン",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "やかん",
+   "kanji": "薬缶",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "おさら",
+   "kanji": "お皿",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品",
+   "uncommon": true
+  },
+  {
+   "yomi": "こっぷ",
+   "kanji": "コップ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ちゃわん",
+   "kanji": "茶碗",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "はし",
+   "kanji": "箸",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "すぷーん",
+   "kanji": "スプーン",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ふぉーく",
+   "kanji": "フォーク",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "ないふ",
+   "kanji": "ナイフ",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "まぐかっぷ",
+   "kanji": "マグカップ",
+   "len": 5,
+   "level": 1,
+   "genre": "日用品",
+   "uncommon": true
+  },
+  {
+   "yomi": "すいとう",
+   "kanji": "水筒",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品"
+  },
+  {
+   "yomi": "べんとうばこ",
+   "kanji": "弁当箱",
+   "len": 6,
+   "level": 1,
+   "genre": "日用品",
+   "uncommon": true
+  },
+  {
+   "yomi": "おたま",
+   "kanji": "お玉",
+   "len": 3,
+   "level": 1,
+   "genre": "日用品",
+   "uncommon": true
+  },
+  {
+   "yomi": "しゃもじ",
+   "kanji": "杓文字",
+   "len": 4,
+   "level": 1,
+   "genre": "日用品",
+   "uncommon": true
+  },
+  {
+   "yomi": "ざる",
+   "kanji": "笊",
+   "len": 2,
+   "level": 1,
+   "genre": "日用品",
+   "uncommon": true
+  },
+  {
+   "yomi": "がっこう",
+   "kanji": "学校",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "きょうしつ",
+   "kanji": "教室",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "としょしつ",
+   "kanji": "図書室",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "たいいくかん",
+   "kanji": "体育館",
+   "len": 6,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "おんがくしつ",
+   "kanji": "音楽室",
+   "len": 6,
+   "level": 1,
+   "genre": "学校",
+   "uncommon": true
+  },
+  {
+   "yomi": "ほけんしつ",
+   "kanji": "保健室",
+   "len": 5,
+   "level": 1,
+   "genre": "学校",
+   "uncommon": true
+  },
+  {
+   "yomi": "こうてい",
+   "kanji": "校庭",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "こくばん",
+   "kanji": "黒板",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ちょーく",
+   "kanji": "チョーク",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "えんぴつ",
+   "kanji": "鉛筆",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "けしごむ",
+   "kanji": "消しゴム",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "じょうぎ",
+   "kanji": "定規",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "のり",
+   "kanji": "糊",
+   "len": 2,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "のーと",
+   "kanji": "ノート",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "きょうかしょ",
+   "kanji": "教科書",
+   "len": 6,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "じしょ",
+   "kanji": "辞書",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ふでばこ",
+   "kanji": "筆箱",
+   "len": 4,
+   "level": 1,
+   "genre": "学校",
+   "uncommon": true
+  },
+  {
+   "yomi": "らんどせる",
+   "kanji": "ランドセル",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "こんぱす",
+   "kanji": "コンパス",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ぶんどき",
+   "kanji": "分度器",
+   "len": 4,
+   "level": 2,
+   "genre": "学校",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぼーるぺん",
+   "kanji": "ボールペン",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "くれよん",
+   "kanji": "クレヨン",
+   "len": 4,
+   "level": 1,
+   "genre": "学校",
+   "uncommon": true
+  },
+  {
+   "yomi": "えのぐ",
+   "kanji": "絵の具",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ぱれっと",
+   "kanji": "パレット",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ふで",
+   "kanji": "筆",
+   "len": 2,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "せろてーぷ",
+   "kanji": "セロテープ",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ほっちきす",
+   "kanji": "ホッチキス",
+   "len": 5,
+   "level": 1,
+   "genre": "学校",
+   "uncommon": true
+  },
+  {
+   "yomi": "くりっぷ",
+   "kanji": "クリップ",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ほん",
+   "kanji": "本",
+   "len": 2,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "まんが",
+   "kanji": "漫画",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "しんぶん",
+   "kanji": "新聞",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "てがみ",
+   "kanji": "手紙",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "はがき",
+   "kanji": "葉書",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "きって",
+   "kanji": "切手",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ふうとう",
+   "kanji": "封筒",
+   "len": 4,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "かれんだー",
+   "kanji": "カレンダー",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ちず",
+   "kanji": "地図",
+   "len": 2,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ちきゅうぎ",
+   "kanji": "地球儀",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "てすと",
+   "kanji": "テスト",
+   "len": 3,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "しゅくだい",
+   "kanji": "宿題",
+   "len": 5,
+   "level": 1,
+   "genre": "学校"
+  },
+  {
+   "yomi": "ふく",
+   "kanji": "服",
+   "len": 2,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "しゃつ",
+   "kanji": "シャツ",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ずぼん",
+   "kanji": "ズボン",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "すかーと",
+   "kanji": "スカート",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "こーと",
+   "kanji": "コート",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "せーたー",
+   "kanji": "セーター",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ぱじゃま",
+   "kanji": "パジャマ",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "きもの",
+   "kanji": "着物",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ゆかた",
+   "kanji": "浴衣",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ぼうし",
+   "kanji": "帽子",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "くつ",
+   "kanji": "靴",
+   "len": 2,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "くつした",
+   "kanji": "靴下",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "てぶくろ",
+   "kanji": "手袋",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "まふらー",
+   "kanji": "マフラー",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ねくたい",
+   "kanji": "ネクタイ",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "べると",
+   "kanji": "ベルト",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "めがね",
+   "kanji": "眼鏡",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "さんぐらす",
+   "kanji": "サングラス",
+   "len": 5,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "うでどけい",
+   "kanji": "腕時計",
+   "len": 5,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ゆびわ",
+   "kanji": "指輪",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ねっくれす",
+   "kanji": "ネックレス",
+   "len": 5,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "さいふ",
+   "kanji": "財布",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "かばん",
+   "kanji": "鞄",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "りゅっく",
+   "kanji": "リュック",
+   "len": 4,
+   "level": 1,
+   "genre": "服",
+   "uncommon": true
+  },
+  {
+   "yomi": "はんかち",
+   "kanji": "ハンカチ",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "てぃっしゅ",
+   "kanji": "ティッシュ",
+   "len": 5,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ますく",
+   "kanji": "マスク",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ぼたん",
+   "kanji": "ボタン",
+   "len": 3,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ぽけっと",
+   "kanji": "ポケット",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "えぷろん",
+   "kanji": "エプロン",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "ながぐつ",
+   "kanji": "長靴",
+   "len": 4,
+   "level": 1,
+   "genre": "服",
+   "uncommon": true
+  },
+  {
+   "yomi": "すにーかー",
+   "kanji": "スニーカー",
+   "len": 5,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "さんだる",
+   "kanji": "サンダル",
+   "len": 4,
+   "level": 1,
+   "genre": "服"
+  },
+  {
+   "yomi": "やきゅう",
+   "kanji": "野球",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "さっかー",
+   "kanji": "サッカー",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "てにす",
+   "kanji": "テニス",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "ごるふ",
+   "kanji": "ゴルフ",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "すきー",
+   "kanji": "スキー",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "すけーと",
+   "kanji": "スケート",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "すいえい",
+   "kanji": "水泳",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "たっきゅう",
+   "kanji": "卓球",
+   "len": 5,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "ばどみんとん",
+   "kanji": "バドミントン",
+   "len": 6,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "じゅうどう",
+   "kanji": "柔道",
+   "len": 5,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "けんどう",
+   "kanji": "剣道",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "からて",
+   "kanji": "空手",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "すもう",
+   "kanji": "相撲",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "まらそん",
+   "kanji": "マラソン",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "ぼーりんぐ",
+   "kanji": "ボウリング",
+   "len": 5,
+   "level": 1,
+   "genre": "スポーツ",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぼーる",
+   "kanji": "ボール",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "ばっと",
+   "kanji": "バット",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "ぐろーぶ",
+   "kanji": "グローブ",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "らけっと",
+   "kanji": "ラケット",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "なわとび",
+   "kanji": "縄跳び",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "とびばこ",
+   "kanji": "跳び箱",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ",
+   "uncommon": true
+  },
+  {
+   "yomi": "てつぼう",
+   "kanji": "鉄棒",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "ぶらんこ",
+   "kanji": "ブランコ",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "すべりだい",
+   "kanji": "滑り台",
+   "len": 5,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "しーそー",
+   "kanji": "シーソー",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ",
+   "uncommon": true
+  },
+  {
+   "yomi": "すなば",
+   "kanji": "砂場",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ",
+   "uncommon": true
+  },
+  {
+   "yomi": "おりがみ",
+   "kanji": "折り紙",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "つみき",
+   "kanji": "積み木",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぱずる",
+   "kanji": "パズル",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "とらんぷ",
+   "kanji": "トランプ",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "しょうぎ",
+   "kanji": "将棋",
+   "len": 4,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "いご",
+   "kanji": "囲碁",
+   "len": 2,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "おせろ",
+   "kanji": "オセロ",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ",
+   "uncommon": true
+  },
+  {
+   "yomi": "かるた",
+   "kanji": "歌留多",
+   "len": 3,
+   "level": 1,
+   "genre": "スポーツ"
+  },
+  {
+   "yomi": "ぴあの",
+   "kanji": "ピアノ",
+   "len": 3,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "ぎたー",
+   "kanji": "ギター",
+   "len": 3,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "ばいおりん",
+   "kanji": "バイオリン",
+   "len": 5,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "とらんぺっと",
+   "kanji": "トランペット",
+   "len": 6,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "ふるーと",
+   "kanji": "フルート",
+   "len": 4,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "たいこ",
+   "kanji": "太鼓",
+   "len": 3,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "らっぱ",
+   "kanji": "喇叭",
+   "len": 3,
+   "level": 1,
+   "genre": "音楽",
+   "uncommon": true
+  },
+  {
+   "yomi": "すず",
+   "kanji": "鈴",
+   "len": 2,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "はーもにか",
+   "kanji": "ハーモニカ",
+   "len": 5,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "りこーだー",
+   "kanji": "リコーダー",
+   "len": 5,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "どらむ",
+   "kanji": "ドラム",
+   "len": 3,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "もっきん",
+   "kanji": "木琴",
+   "len": 4,
+   "level": 1,
+   "genre": "音楽",
+   "uncommon": true
+  },
+  {
+   "yomi": "てっきん",
+   "kanji": "鉄琴",
+   "len": 4,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "たんばりん",
+   "kanji": "タンバリン",
+   "len": 5,
+   "level": 1,
+   "genre": "音楽",
+   "uncommon": true
+  },
+  {
+   "yomi": "うた",
+   "kanji": "歌",
+   "len": 2,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "おんがく",
+   "kanji": "音楽",
+   "len": 4,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "りずむ",
+   "kanji": "リズム",
+   "len": 3,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "えき",
+   "kanji": "駅",
+   "len": 2,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "くうこう",
+   "kanji": "空港",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "みなと",
+   "kanji": "港",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "こうえん",
+   "kanji": "公園",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "どうぶつえん",
+   "kanji": "動物園",
+   "len": 6,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "すいぞくかん",
+   "kanji": "水族館",
+   "len": 6,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ゆうえんち",
+   "kanji": "遊園地",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "びじゅつかん",
+   "kanji": "美術館",
+   "len": 6,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "はくぶつかん",
+   "kanji": "博物館",
+   "len": 6,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "としょかん",
+   "kanji": "図書館",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "えいがかん",
+   "kanji": "映画館",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "びょういん",
+   "kanji": "病院",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ぎんこう",
+   "kanji": "銀行",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ゆうびんきょく",
+   "kanji": "郵便局",
+   "len": 7,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "けいさつしょ",
+   "kanji": "警察署",
+   "len": 6,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "しょうぼうしょ",
+   "kanji": "消防署",
+   "len": 7,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ほんや",
+   "kanji": "本屋",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ぱんや",
+   "kanji": "パン屋",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "はなや",
+   "kanji": "花屋",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "さかなや",
+   "kanji": "魚屋",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "すーぱー",
+   "kanji": "スーパー",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "こんびに",
+   "kanji": "コンビニ",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "でぱーと",
+   "kanji": "デパート",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "れすとらん",
+   "kanji": "レストラン",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "きっさてん",
+   "kanji": "喫茶店",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ほてる",
+   "kanji": "ホテル",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "りょかん",
+   "kanji": "旅館",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "じんじゃ",
+   "kanji": "神社",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "おてら",
+   "kanji": "お寺",
+   "len": 3,
+   "level": 1,
+   "genre": "場所",
+   "uncommon": true
+  },
+  {
+   "yomi": "しろ",
+   "kanji": "城",
+   "len": 2,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "とんねる",
+   "kanji": "トンネル",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "みち",
+   "kanji": "道",
+   "len": 2,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "こうさてん",
+   "kanji": "交差点",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "しんごう",
+   "kanji": "信号",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ぽすと",
+   "kanji": "ポスト",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "あか",
+   "kanji": "赤",
+   "len": 2,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "あお",
+   "kanji": "青",
+   "len": 2,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "きいろ",
+   "kanji": "黄色",
+   "len": 3,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "みどり",
+   "kanji": "緑",
+   "len": 3,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "くろ",
+   "kanji": "黒",
+   "len": 2,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "ちゃいろ",
+   "kanji": "茶色",
+   "len": 4,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "ぴんく",
+   "kanji": "ピンク",
+   "len": 3,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "おれんじ",
+   "kanji": "オレンジ",
+   "len": 4,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "むらさき",
+   "kanji": "紫",
+   "len": 4,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "はいいろ",
+   "kanji": "灰色",
+   "len": 4,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "みずいろ",
+   "kanji": "水色",
+   "len": 4,
+   "level": 1,
+   "genre": "色"
+  },
+  {
+   "yomi": "まる",
+   "kanji": "丸",
+   "len": 2,
+   "level": 1,
+   "genre": "形"
+  },
+  {
+   "yomi": "さんかく",
+   "kanji": "三角",
+   "len": 4,
+   "level": 1,
+   "genre": "形"
+  },
+  {
+   "yomi": "しかく",
+   "kanji": "四角",
+   "len": 3,
+   "level": 1,
+   "genre": "形"
+  },
+  {
+   "yomi": "だえん",
+   "kanji": "楕円",
+   "len": 3,
+   "level": 2,
+   "genre": "形"
+  },
+  {
+   "yomi": "ひしがた",
+   "kanji": "菱形",
+   "len": 4,
+   "level": 2,
+   "genre": "形",
+   "uncommon": true
+  },
+  {
+   "yomi": "きゅう",
+   "kanji": "球",
+   "len": 3,
+   "level": 1,
+   "genre": "形"
+  },
+  {
+   "yomi": "あさ",
+   "kanji": "朝",
+   "len": 2,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "ひる",
+   "kanji": "昼",
+   "len": 2,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "ゆうがた",
+   "kanji": "夕方",
+   "len": 4,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "よる",
+   "kanji": "夜",
+   "len": 2,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "きょう",
+   "kanji": "今日",
+   "len": 3,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "あした",
+   "kanji": "明日",
+   "len": 3,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "きのう",
+   "kanji": "昨日",
+   "len": 3,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "はる",
+   "kanji": "春",
+   "len": 2,
+   "level": 1,
+   "genre": "季節"
+  },
+  {
+   "yomi": "なつ",
+   "kanji": "夏",
+   "len": 2,
+   "level": 1,
+   "genre": "季節"
+  },
+  {
+   "yomi": "あき",
+   "kanji": "秋",
+   "len": 2,
+   "level": 1,
+   "genre": "季節"
+  },
+  {
+   "yomi": "ふゆ",
+   "kanji": "冬",
+   "len": 2,
+   "level": 1,
+   "genre": "季節"
+  },
+  {
+   "yomi": "しょうがつ",
+   "kanji": "正月",
+   "len": 5,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "たんじょうび",
+   "kanji": "誕生日",
+   "len": 6,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "まつり",
+   "kanji": "祭り",
+   "len": 3,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "はなび",
+   "kanji": "花火",
+   "len": 3,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "おつきみ",
+   "kanji": "お月見",
+   "len": 4,
+   "level": 1,
+   "genre": "行事",
+   "nojm": true
+  },
+  {
+   "yomi": "ひなまつり",
+   "kanji": "雛祭り",
+   "len": 5,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "たなばた",
+   "kanji": "七夕",
+   "len": 4,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "いしゃ",
+   "kanji": "医者",
+   "len": 3,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "かんごし",
+   "kanji": "看護師",
+   "len": 4,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "せんせい",
+   "kanji": "先生",
+   "len": 4,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "けいさつかん",
+   "kanji": "警察官",
+   "len": 6,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "しょうぼうし",
+   "kanji": "消防士",
+   "len": 6,
+   "level": 1,
+   "genre": "仕事",
+   "uncommon": true
+  },
+  {
+   "yomi": "うんてんしゅ",
+   "kanji": "運転手",
+   "len": 6,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "ぱいろっと",
+   "kanji": "パイロット",
+   "len": 5,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "りょうりにん",
+   "kanji": "料理人",
+   "len": 6,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "かしゅ",
+   "kanji": "歌手",
+   "len": 3,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "はいゆう",
+   "kanji": "俳優",
+   "len": 4,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "さっか",
+   "kanji": "作家",
+   "len": 3,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "がか",
+   "kanji": "画家",
+   "len": 2,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "だいく",
+   "kanji": "大工",
+   "len": 3,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "のうか",
+   "kanji": "農家",
+   "len": 3,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "りょうし",
+   "kanji": "漁師",
+   "len": 4,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "びようし",
+   "kanji": "美容師",
+   "len": 4,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "べんごし",
+   "kanji": "弁護士",
+   "len": 4,
+   "level": 2,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "うちゅうひこうし",
+   "kanji": "宇宙飛行士",
+   "len": 8,
+   "level": 1,
+   "genre": "仕事"
+  },
+  {
+   "yomi": "かぞく",
+   "kanji": "家族",
+   "len": 3,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "ちち",
+   "kanji": "父",
+   "len": 2,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "はは",
+   "kanji": "母",
+   "len": 2,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "あに",
+   "kanji": "兄",
+   "len": 2,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "あね",
+   "kanji": "姉",
+   "len": 2,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "おとうと",
+   "kanji": "弟",
+   "len": 4,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "いもうと",
+   "kanji": "妹",
+   "len": 4,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "そふ",
+   "kanji": "祖父",
+   "len": 2,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "そぼ",
+   "kanji": "祖母",
+   "len": 2,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "おじ",
+   "kanji": "叔父",
+   "len": 2,
+   "level": 2,
+   "genre": "人"
+  },
+  {
+   "yomi": "おば",
+   "kanji": "叔母",
+   "len": 2,
+   "level": 2,
+   "genre": "人"
+  },
+  {
+   "yomi": "いとこ",
+   "kanji": "従兄弟",
+   "len": 3,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "あかちゃん",
+   "kanji": "赤ちゃん",
+   "len": 5,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "こども",
+   "kanji": "子供",
+   "len": 3,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "おとな",
+   "kanji": "大人",
+   "len": 3,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "ともだち",
+   "kanji": "友達",
+   "len": 4,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "せんぱい",
+   "kanji": "先輩",
+   "len": 4,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "こうはい",
+   "kanji": "後輩",
+   "len": 4,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "おとこ",
+   "kanji": "男",
+   "len": 3,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "おんな",
+   "kanji": "女",
+   "len": 3,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "ひと",
+   "kanji": "人",
+   "len": 2,
+   "level": 1,
+   "genre": "人"
+  },
+  {
+   "yomi": "えがお",
+   "kanji": "笑顔",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "なみだ",
+   "kanji": "涙",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "ゆめ",
+   "kanji": "夢",
+   "len": 2,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "きぼう",
+   "kanji": "希望",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "ゆうき",
+   "kanji": "勇気",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "あんしん",
+   "kanji": "安心",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "ふあん",
+   "kanji": "不安",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "いかり",
+   "kanji": "怒り",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "かなしみ",
+   "kanji": "悲しみ",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "よろこび",
+   "kanji": "喜び",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "おどろき",
+   "kanji": "驚き",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "こころ",
+   "kanji": "心",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "いのち",
+   "kanji": "命",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "あい",
+   "kanji": "愛",
+   "len": 2,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "へいわ",
+   "kanji": "平和",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "しあわせ",
+   "kanji": "幸せ",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "げんき",
+   "kanji": "元気",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "けんこう",
+   "kanji": "健康",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "つかれ",
+   "kanji": "疲れ",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "ねむけ",
+   "kanji": "眠気",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "きもち",
+   "kanji": "気持ち",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "おもいで",
+   "kanji": "思い出",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "きおく",
+   "kanji": "記憶",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "ひみつ",
+   "kanji": "秘密",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "やくそく",
+   "kanji": "約束",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "うそ",
+   "kanji": "嘘",
+   "len": 2,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "ほんとう",
+   "kanji": "本当",
+   "len": 4,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "じゆう",
+   "kanji": "自由",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "せいぎ",
+   "kanji": "正義",
+   "len": 3,
+   "level": 1,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "えいえん",
+   "kanji": "永遠",
+   "len": 4,
+   "level": 2,
+   "genre": "気持ち"
+  },
+  {
+   "yomi": "さんぽ",
+   "kanji": "散歩",
+   "len": 3,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "りょこう",
+   "kanji": "旅行",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "かいもの",
+   "kanji": "買い物",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "りょうり",
+   "kanji": "料理",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "そうじ",
+   "kanji": "掃除",
+   "len": 3,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "せんたく",
+   "kanji": "洗濯",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "はみがき",
+   "kanji": "歯磨き",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "せんがん",
+   "kanji": "洗顔",
+   "len": 4,
+   "level": 1,
+   "genre": "行動",
+   "uncommon": true
+  },
+  {
+   "yomi": "どくしょ",
+   "kanji": "読書",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "べんきょう",
+   "kanji": "勉強",
+   "len": 5,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "うんどう",
+   "kanji": "運動",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "しごと",
+   "kanji": "仕事",
+   "len": 3,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "きゅうけい",
+   "kanji": "休憩",
+   "len": 5,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "すいみん",
+   "kanji": "睡眠",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "しゅっぱつ",
+   "kanji": "出発",
+   "len": 5,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "とうちゃく",
+   "kanji": "到着",
+   "len": 5,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "あんない",
+   "kanji": "案内",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "そうだん",
+   "kanji": "相談",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "じゅんび",
+   "kanji": "準備",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "れんしゅう",
+   "kanji": "練習",
+   "len": 5,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "しあい",
+   "kanji": "試合",
+   "len": 3,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "おうえん",
+   "kanji": "応援",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "さつえい",
+   "kanji": "撮影",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "はつめい",
+   "kanji": "発明",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "はっけん",
+   "kanji": "発見",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "ちょうさ",
+   "kanji": "調査",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "かんさつ",
+   "kanji": "観察",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "じっけん",
+   "kanji": "実験",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "けいさん",
+   "kanji": "計算",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "けんさく",
+   "kanji": "検索",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "きろく",
+   "kanji": "記録",
+   "len": 3,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "せいり",
+   "kanji": "整理",
+   "len": 3,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "しゅうり",
+   "kanji": "修理",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "あんぜん",
+   "kanji": "安全",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "ちゅうい",
+   "kanji": "注意",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "せいこう",
+   "kanji": "成功",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "しっぱい",
+   "kanji": "失敗",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "ちょうせん",
+   "kanji": "挑戦",
+   "len": 5,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "だっしゅつ",
+   "kanji": "脱出",
+   "len": 5,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "ぼうけん",
+   "kanji": "冒険",
+   "len": 4,
+   "level": 1,
+   "genre": "行動"
+  },
+  {
+   "yomi": "あずき",
+   "kanji": "小豆",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ごま",
+   "kanji": "胡麻",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "わかめ",
+   "kanji": "若布",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "こんぶ",
+   "kanji": "昆布",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "かつおぶし",
+   "kanji": "鰹節",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "にぼし",
+   "kanji": "煮干し",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ひじき",
+   "kanji": "鹿尾菜",
+   "len": 3,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "きなこ",
+   "kanji": "黄粉",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あんこ",
+   "kanji": "餡子",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "くろみつ",
+   "kanji": "黒蜜",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "みるく",
+   "kanji": "ミルク",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "くりーむ",
+   "kanji": "クリーム",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "こーん",
+   "kanji": "コーン",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "つな",
+   "kanji": "ツナ",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "はむ",
+   "kanji": "ハム",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "そーせーじ",
+   "kanji": "ソーセージ",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "べーこん",
+   "kanji": "ベーコン",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "すてーき",
+   "kanji": "ステーキ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "ろーるけーき",
+   "kanji": "ロールケーキ",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぱい",
+   "kanji": "パイ",
+   "len": 2,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "たると",
+   "kanji": "タルト",
+   "len": 3,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぷれっつぇる",
+   "kanji": "プレッツェル",
+   "len": 6,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "まふぃん",
+   "kanji": "マフィン",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "べーぐる",
+   "kanji": "ベーグル",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "くろわっさん",
+   "kanji": "クロワッサン",
+   "len": 6,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ばげっと",
+   "kanji": "バゲット",
+   "len": 4,
+   "level": 2,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "めろんぱん",
+   "kanji": "メロンパン",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "あんぱん",
+   "kanji": "あんパン",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "かれーぱん",
+   "kanji": "カレーパン",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "やきいも",
+   "kanji": "焼き芋",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "かきごおり",
+   "kanji": "かき氷",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物"
+  },
+  {
+   "yomi": "わたあめ",
+   "kanji": "綿飴",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "りんごあめ",
+   "kanji": "林檎飴",
+   "len": 5,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "たぴおか",
+   "kanji": "タピオカ",
+   "len": 4,
+   "level": 1,
+   "genre": "食べ物",
+   "uncommon": true
+  },
+  {
+   "yomi": "ことば",
+   "kanji": "言葉",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "なまえ",
+   "kanji": "名前",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "にっき",
+   "kanji": "日記",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "ものがたり",
+   "kanji": "物語",
+   "len": 5,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "し",
+   "kanji": "詩",
+   "len": 1,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "しょうせつ",
+   "kanji": "小説",
+   "len": 5,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "えほん",
+   "kanji": "絵本",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "もんだい",
+   "kanji": "問題",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "こたえ",
+   "kanji": "答え",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "ひんと",
+   "kanji": "ヒント",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "あんごう",
+   "kanji": "暗号",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "きごう",
+   "kanji": "記号",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "すうじ",
+   "kanji": "数字",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "もじ",
+   "kanji": "文字",
+   "len": 2,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "かんじ",
+   "kanji": "漢字",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "ひらがな",
+   "kanji": "平仮名",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "かたかな",
+   "kanji": "片仮名",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "えいご",
+   "kanji": "英語",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "にほんご",
+   "kanji": "日本語",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "いみ",
+   "kanji": "意味",
+   "len": 2,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "るーる",
+   "kanji": "ルール",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "ほうそく",
+   "kanji": "法則",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "れきし",
+   "kanji": "歴史",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "ちり",
+   "kanji": "地理",
+   "len": 2,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "かがく",
+   "kanji": "科学",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "すうがく",
+   "kanji": "数学",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "さんすう",
+   "kanji": "算数",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "こくご",
+   "kanji": "国語",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "りか",
+   "kanji": "理科",
+   "len": 2,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "しゃかい",
+   "kanji": "社会",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "たいいく",
+   "kanji": "体育",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "びじゅつ",
+   "kanji": "美術",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "ずこう",
+   "kanji": "図工",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば",
+   "uncommon": true
+  },
+  {
+   "yomi": "かていか",
+   "kanji": "家庭科",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "てんすう",
+   "kanji": "点数",
+   "len": 4,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "じゅぎょう",
+   "kanji": "授業",
+   "len": 5,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "そつぎょう",
+   "kanji": "卒業",
+   "len": 5,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "にゅうがく",
+   "kanji": "入学",
+   "len": 5,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "きせつ",
+   "kanji": "季節",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "せかい",
+   "kanji": "世界",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "くに",
+   "kanji": "国",
+   "len": 2,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "まち",
+   "kanji": "町",
+   "len": 2,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "むら",
+   "kanji": "村",
+   "len": 2,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "とかい",
+   "kanji": "都会",
+   "len": 3,
+   "level": 1,
+   "genre": "ことば"
+  },
+  {
+   "yomi": "てつ",
+   "kanji": "鉄",
+   "len": 2,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "き",
+   "kanji": "木",
+   "len": 1,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "かみ",
+   "kanji": "紙",
+   "len": 2,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "ぬの",
+   "kanji": "布",
+   "len": 2,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "がらす",
+   "kanji": "ガラス",
+   "len": 3,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "ごむ",
+   "kanji": "ゴム",
+   "len": 2,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "いと",
+   "kanji": "糸",
+   "len": 2,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "けいと",
+   "kanji": "毛糸",
+   "len": 3,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "ひも",
+   "kanji": "紐",
+   "len": 2,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "ろーぷ",
+   "kanji": "ロープ",
+   "len": 3,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "くさり",
+   "kanji": "鎖",
+   "len": 3,
+   "level": 1,
+   "genre": "素材"
+  },
+  {
+   "yomi": "ねじ",
+   "kanji": "螺子",
+   "len": 2,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "くぎ",
+   "kanji": "釘",
+   "len": 2,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "かなづち",
+   "kanji": "金槌",
+   "len": 4,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "のこぎり",
+   "kanji": "鋸",
+   "len": 4,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "どらいばー",
+   "kanji": "ドライバー",
+   "len": 5,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "ぺんち",
+   "kanji": "ペンチ",
+   "len": 3,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "すぱな",
+   "kanji": "スパナ",
+   "len": 3,
+   "level": 2,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "れんち",
+   "kanji": "レンチ",
+   "len": 3,
+   "level": 2,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "おの",
+   "kanji": "斧",
+   "len": 2,
+   "level": 1,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "つるはし",
+   "kanji": "鶴嘴",
+   "len": 4,
+   "level": 2,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "すこっぷ",
+   "kanji": "スコップ",
+   "len": 4,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "くわ",
+   "kanji": "鍬",
+   "len": 2,
+   "level": 2,
+   "genre": "道具"
+  },
+  {
+   "yomi": "じしゃく",
+   "kanji": "磁石",
+   "len": 4,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "むしめがね",
+   "kanji": "虫眼鏡",
+   "len": 5,
+   "level": 1,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "けんびきょう",
+   "kanji": "顕微鏡",
+   "len": 6,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "ぼうえんきょう",
+   "kanji": "望遠鏡",
+   "len": 7,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "おんどけい",
+   "kanji": "温度計",
+   "len": 5,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "たいおんけい",
+   "kanji": "体温計",
+   "len": 6,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "たいじゅうけい",
+   "kanji": "体重計",
+   "len": 7,
+   "level": 1,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "てんびん",
+   "kanji": "天秤",
+   "len": 4,
+   "level": 2,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "はかり",
+   "kanji": "秤",
+   "len": 3,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "めじゃー",
+   "kanji": "メジャー",
+   "len": 4,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "きゃたつ",
+   "kanji": "脚立",
+   "len": 4,
+   "level": 2,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "はしご",
+   "kanji": "梯子",
+   "len": 3,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "らしんばん",
+   "kanji": "羅針盤",
+   "len": 5,
+   "level": 2,
+   "genre": "道具"
+  },
+  {
+   "yomi": "ふえ",
+   "kanji": "笛",
+   "len": 2,
+   "level": 1,
+   "genre": "音楽"
+  },
+  {
+   "yomi": "きき",
+   "kanji": "機器",
+   "len": 2,
+   "level": 2,
+   "genre": "道具"
+  },
+  {
+   "yomi": "そうち",
+   "kanji": "装置",
+   "len": 3,
+   "level": 2,
+   "genre": "道具"
+  },
+  {
+   "yomi": "きかい",
+   "kanji": "機械",
+   "len": 3,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "ろぼっと",
+   "kanji": "ロボット",
+   "len": 4,
+   "level": 1,
+   "genre": "道具"
+  },
+  {
+   "yomi": "せんさー",
+   "kanji": "センサー",
+   "len": 4,
+   "level": 2,
+   "genre": "道具"
+  },
+  {
+   "yomi": "どろーん",
+   "kanji": "ドローン",
+   "len": 4,
+   "level": 1,
+   "genre": "道具",
+   "uncommon": true
+  },
+  {
+   "yomi": "ぷーる",
+   "kanji": "プール",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "すたじあむ",
+   "kanji": "スタジアム",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ぐらんど",
+   "kanji": "グランド",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "げーむせんたー",
+   "kanji": "ゲームセンター",
+   "len": 7,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ぼーりんぐじょう",
+   "kanji": "ボウリング場",
+   "len": 8,
+   "level": 1,
+   "genre": "場所",
+   "uncommon": true
+  },
+  {
+   "yomi": "きゃんぷじょう",
+   "kanji": "キャンプ場",
+   "len": 7,
+   "level": 1,
+   "genre": "場所",
+   "uncommon": true
+  },
+  {
+   "yomi": "びーち",
+   "kanji": "ビーチ",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ひろば",
+   "kanji": "広場",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "こうじょう",
+   "kanji": "工場",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "そうこ",
+   "kanji": "倉庫",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "おふぃす",
+   "kanji": "オフィス",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "かいぎしつ",
+   "kanji": "会議室",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "うけつけ",
+   "kanji": "受付",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ろびー",
+   "kanji": "ロビー",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ろうか",
+   "kanji": "廊下",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "おくじょう",
+   "kanji": "屋上",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ちかしつ",
+   "kanji": "地下室",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "ちゅうしゃじょう",
+   "kanji": "駐車場",
+   "len": 8,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "がそりんすたんど",
+   "kanji": "ガソリンスタンド",
+   "len": 8,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "やくきょく",
+   "kanji": "薬局",
+   "len": 5,
+   "level": 1,
+   "genre": "場所",
+   "nojm": true
+  },
+  {
+   "yomi": "はいしゃ",
+   "kanji": "歯医者",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "とこや",
+   "kanji": "床屋",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "びよういん",
+   "kanji": "美容院",
+   "len": 5,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "くりーにんぐ",
+   "kanji": "クリーニング",
+   "len": 6,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "せんとう",
+   "kanji": "銭湯",
+   "len": 4,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "さうな",
+   "kanji": "サウナ",
+   "len": 3,
+   "level": 1,
+   "genre": "場所"
+  },
+  {
+   "yomi": "おみやげや",
+   "kanji": "お土産屋",
+   "len": 5,
+   "level": 1,
+   "genre": "場所",
+   "nojm": true
+  },
+  {
+   "yomi": "いべんと",
+   "kanji": "イベント",
+   "len": 4,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "ぱーてぃー",
+   "kanji": "パーティー",
+   "len": 5,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "えんそく",
+   "kanji": "遠足",
+   "len": 4,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "うんどうかい",
+   "kanji": "運動会",
+   "len": 6,
+   "level": 1,
+   "genre": "行事"
+  },
+  {
+   "yomi": "ぶんかさい",
+   "kanji": "文化祭",
+   "len": 5,
+   "level": 1,
+   "genre": "行事",
+   "uncommon": true
+  },
+  {
+   "yomi": "みらい",
+   "kanji": "未来",
+   "len": 3,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "かこ",
+   "kanji": "過去",
+   "len": 2,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "げんざい",
+   "kanji": "現在",
+   "len": 4,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "ことし",
+   "kanji": "今年",
+   "len": 3,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "らいねん",
+   "kanji": "来年",
+   "len": 4,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "きょねん",
+   "kanji": "去年",
+   "len": 4,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "まいにち",
+   "kanji": "毎日",
+   "len": 4,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "しゅうまつ",
+   "kanji": "週末",
+   "len": 5,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "へいじつ",
+   "kanji": "平日",
+   "len": 4,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "きゅうじつ",
+   "kanji": "休日",
+   "len": 5,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "びょう",
+   "kanji": "秒",
+   "len": 3,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "ふん",
+   "kanji": "分",
+   "len": 2,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "じかん",
+   "kanji": "時間",
+   "len": 3,
+   "level": 1,
+   "genre": "時間"
+  },
+  {
+   "yomi": "きた",
+   "kanji": "北",
+   "len": 2,
+   "level": 1,
+   "genre": "方位"
+  },
+  {
+   "yomi": "みなみ",
+   "kanji": "南",
+   "len": 3,
+   "level": 1,
+   "genre": "方位"
+  },
+  {
+   "yomi": "ひがし",
+   "kanji": "東",
+   "len": 3,
+   "level": 1,
+   "genre": "方位"
+  },
+  {
+   "yomi": "にし",
+   "kanji": "西",
+   "len": 2,
+   "level": 1,
+   "genre": "方位"
+  },
+  {
+   "yomi": "みぎ",
+   "kanji": "右",
+   "len": 2,
+   "level": 1,
+   "genre": "方位"
+  },
+  {
+   "yomi": "ひだり",
+   "kanji": "左",
+   "len": 3,
+   "level": 1,
+   "genre": "方位"
+  }
+ ]
+}

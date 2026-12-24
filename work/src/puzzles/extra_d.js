@@ -1,0 +1,20 @@
+// 追加候補の型（担当d）。1型1ファイル（extra_d_*.js）で作り、ここに足す
+import roma_skel from './extra_d_roma_skel.js';
+import opp_pick from './extra_d_opp_pick.js';
+import gyaku_dentaku from './extra_d_gyaku_dentaku.js';
+import ten_make from './extra_d_ten_make.js';
+import venn3 from './extra_d_venn3.js';
+import fuse_op from './extra_d_fuse_op.js';
+import elevator from './extra_d_elevator.js';
+import majin from './extra_d_majin.js';
+import anamorph from './extra_d_anamorph.js';
+import parallax from './extra_d_parallax.js';
+import moire from './extra_d_moire.js';
+import landolt from './extra_d_landolt.js';
+import shade_sort from './extra_d_shade_sort.js';
+import address_bar from './extra_d_address_bar.js';
+import try_log from './extra_d_try_log.js';
+import copy_paste from './extra_d_copy_paste.js';
+import reopen from './extra_d_reopen.js';
+import grille from './extra_d_grille.js';
+export default [roma_skel, opp_pick, gyaku_dentaku, ten_make, venn3, fuse_op, elevator, majin, anamorph, parallax, moire, landolt, shade_sort, address_bar, try_log, copy_paste, reopen, grille];
